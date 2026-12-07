@@ -36,28 +36,6 @@
       });
     }
 
-    var nl = $("#newsletter-form");
-    if (nl) {
-      nl.addEventListener("submit", function (e) {
-        e.preventDefault();
-        var msg = $("#newsletter-msg");
-        if (msg) msg.classList.add("is-on");
-        nl.reset();
-      });
-    }
-
-    var form = $("#contact-form");
-    if (form) {
-      form.addEventListener("submit", function (e) {
-        e.preventDefault();
-        var name = ($("#c-name") || {}).value || "";
-        var mail = ($("#c-mail") || {}).value || "";
-        var body = ($("#c-msg") || {}).value || "";
-        location.href = "mailto:info@xnews.example" +
-          "?subject=" + encodeURIComponent("رسالة من موقع X News — " + name) +
-          "&body=" + encodeURIComponent(body + "\n\n— " + name + " (" + mail + ")");
-      });
-    }
   }
 
   /* ---------------- البحث (الصفحة الوحيدة اللي بتعتمد على JS) ---------------- */

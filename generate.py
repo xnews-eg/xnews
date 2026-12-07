@@ -193,13 +193,9 @@ SIDEBAR = """      <aside class="sidebar">
         </div>
         <div class="newsletter" id="newsletter">
           <span class="newsletter__kicker">نشرة X NEWS</span>
-          <h2 class="newsletter__title">أهم 10 أخبار قبل صباحك في بريدك</h2>
-          <p class="newsletter__text">موجز صباحي مختصر من تحرير X News، يوصلك كل يوم الساعة 8 صباحًا.</p>
-          <form class="newsletter__form" id="newsletter-form" novalidate>
-            <input type="email" placeholder="بريدك الإلكتروني" aria-label="بريدك الإلكتروني" required>
-            <button type="submit">اشترك</button>
-          </form>
-          <p class="newsletter__msg" id="newsletter-msg">تم. هنفعّل الاشتراك بعد ربط خدمة البريد.</p>
+          <h2 class="newsletter__title">الموجز الصباحي — قريبًا</h2>
+          <p class="newsletter__text">بنجهّز نشرة صباحية مختصرة من تحرير X News. الاشتراك هيفتح أول ما نربط خدمة البريد، ومش بناخد أي بريد دلوقتي.</p>
+          <p class="newsletter__msg" id="newsletter-msg">الاشتراك مش مفعّل لسه.</p>
         </div>
         <div class="ad"><span>مساحة إعلانية</span><span>300 × 250</span></div>
       </aside>"""
@@ -254,7 +250,7 @@ def shell(title, desc, canonical, og_image, og_type, body, active_key):
     </div>
     <div class="topbar__socials">
       <a href="contact.html">تليجرام</a><a href="contact.html">فيسبوك</a><a href="contact.html">X</a>
-      <a href="#newsletter">النشرة البريدية</a>
+      <a href="#newsletter">النشرة البريدية (قريبًا)</a>
     </div>
   </div>
 </div>
@@ -272,8 +268,7 @@ def shell(title, desc, canonical, og_image, og_type, body, active_key):
       </form>
     </div>
     <div class="header__actions">
-      <a class="btn btn--ghost" href="contact.html">تسجيل الدخول</a>
-      <a class="btn btn--red" href="#newsletter">اشترك</a>
+      <a class="btn btn--red" href="#newsletter">النشرة قريبًا</a>
     </div>
     <button class="iconbtn iconbtn--menu" type="button" data-drawer-toggle aria-label="القائمة">%(menu_icon)s</button>
     <a class="iconbtn iconbtn--search" href="search.html" aria-label="بحث">%(search_icon)s</a>
@@ -344,8 +339,7 @@ def shell(title, desc, canonical, og_image, og_type, body, active_key):
     </div>
     <nav>%(nav)s</nav>
     <div class="drawer__actions">
-      <a class="btn btn--ghost" href="contact.html">تسجيل الدخول</a>
-      <a class="btn btn--red" href="#newsletter">اشترك</a>
+      <a class="btn btn--red" href="#newsletter">النشرة قريبًا</a>
     </div>
   </div>
 </div>
@@ -610,20 +604,17 @@ CONTACT_BODY = """<main class="page" id="main">
     <div class="pagehead">
       <div class="breadcrumb"><a href="index.html">الرئيسية</a>CHEV<span>اتصل بنا</span></div>
       <h1>اتصل بنا</h1>
-      <p>عندك خبر، تصحيح، أو عايز تعلن معانا؟ ابعتلنا وهنرد عليك.</p>
+      <p>عندك خبر، تصحيح، أو عايز تعلن معانا؟ قنوات التواصل الرسمية هتتعلن هنا أول ما تتجهّز.</p>
     </div>
     <div class="contact-grid">
-      <div class="contact-card"><span>البريد الإلكتروني</span><strong>info@xnews.example</strong></div>
-      <div class="contact-card"><span>الخط الساخن</span><strong>يُضاف لاحقًا</strong></div>
-      <div class="contact-card"><span>الإعلان والرعاية</span><strong>ads@xnews.example</strong></div>
+      <div class="contact-card"><span>البريد الإلكتروني</span><strong>هيُعلن قريبًا</strong></div>
+      <div class="contact-card"><span>الإعلان والرعاية</span><strong>هيُعلن قريبًا</strong></div>
     </div>
-    <form class="form-card" id="contact-form" novalidate>
-      <div class="field"><label for="c-name">الاسم</label><input id="c-name" type="text" placeholder="اسمك" required></div>
-      <div class="field"><label for="c-mail">البريد الإلكتروني</label><input id="c-mail" type="email" placeholder="you@example.com" required></div>
-      <div class="field"><label for="c-msg">رسالتك</label><textarea id="c-msg" placeholder="اكتب رسالتك هنا…" required></textarea></div>
-      <button class="btn btn--red" type="submit">ابعت الرسالة</button>
-      <p class="form-note">الموقع ثابت من غير سيرفر، فالرسالة بتفتح في برنامج البريد عندك وانت اللي تبعت.</p>
-    </form>
+    <div class="form-card">
+      <h2>التواصل مش مفعّل لسه</h2>
+      <p>بنجهّز إيميل رسمي للتحرير وخدمة لاستقبال الرسائل. لحد ما يتم، مفيش خانة إرسال على الموقع، ومش بنستقبل رسائل من هنا.</p>
+      <p class="form-note">لو عندك خبر عاجل أو تصحيح، استنى لما نعلن الإيميل الرسمي.</p>
+    </div>
   </div>
 </main>"""
 
@@ -637,7 +628,7 @@ PRIVACY_BODY = """<main class="page" id="main">
     <div class="prose">
       <p>الصفحة دي بتوضح إيه البيانات اللي بنجمعها لما تستخدم X News، وإزاي بنستخدمها.</p>
       <h2>إيه اللي بنجمعه؟</h2>
-      <p>في النسخة الحالية، الموقع ثابت ومش بيسجل حساب ولا بيطلب بيانات شخصية للقراءة. لو اشتركت في النشرة البريدية، بناخد بريدك الإلكتروني عشان نبعتلك الموجز اليومي فقط.</p>
+      <p>في النسخة الحالية، الموقع ثابت ومش بيسجل حساب ولا بيطلب بيانات شخصية للقراءة. النشرة البريدية مش مفعّلة حاليًا، والموقع مش بياخد أي بريد إلكتروني. لما تتفتح، هنوضح هنا إيه البيانات اللي بتتجمع وإزاي توقف الاشتراك.</p>
       <h2>الكوكيز</h2>
       <p>الموقع نفسه مش بيحط كوكيز للتتبع. لو أضفنا إعلانات أو أدوات تحليل بعدين، هنحدّث الصفحة دي وهنوضح إيه اللي بيتجمع.</p>
       <h2>روابط لمواقع تانية</h2>
