@@ -8,7 +8,7 @@ X NEWS — مولّد الصفحات الثابتة
 import json, os, re, html, datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE_URL = "https://bejewelled-praline-d659e3.netlify.app/"
+SITE_URL = "https://xnews-eg.github.io/xnews/"
 DATA = json.load(open(os.path.join(ROOT, "data/articles.json"), encoding="utf-8"))
 SITE = DATA["site"]
 CATS = DATA["categories"]
