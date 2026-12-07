@@ -66,3 +66,16 @@ python3 generate.py          # يبني 30 صفحة: index.html + article-<id>.h
 - قسم: `/category-<key>.html`
 - كل الأخبار: `/category.html`
 - البحث: `/search.html` (الجافاسكريبت هنا فقط)
+
+## إضافة دفعة أخبار جديدة (خطوات مكررة)
+
+1. **اجمع الأخبار**: من مصادر موثوقة (وكالات، صحف كبرى، بيانات رسمية). سجّل لكل خبر: العنوان، الملخص، 3-5 فقرات، القسم، اسم المصدر، ولينك المصدر.
+2. **اكتب بصياغتك**: ممنوع النسخ الحرفي. الفقرة قصيرة (سطرين كحد أقصى)، واللينك والمصدر بيتكتبوا في آخر الخبر.
+3. **الصور**: صور حرة فقط (Wikimedia Commons بترخيص CC0/CC BY/CC BY-SA أو Public Domain)، وسجّل اسم الصورة والمؤلف والترخيص في `image_credit`، وأضف الصورة في `assets/img/`.
+4. **حدّث `data/articles.json`**:
+   - كل خبر object فيه: `id` (إنجليزي قصير وفريد)، `title`، `summary`، `category` (breaking/egypt/world/sports/economy/trending/odd/video)، `image`، `date` (ISO بتوقيت +02:00)، `author`، `source`، `source_url`، `featured`، `breaking`، `tags`، `body` (قائمة فقرات، وتقدر تستخدم `## ` لعنوان فرعي و`> ` لاقتباس و`* ` لنقطة في قائمة)، `image_credit`.
+   - حدّث `breaking_ticker` بأهم 3-4 عناوين.
+5. **ولّد الصفحات**: `python3 generate.py` — بيبني كل صفحات HTML من جديد (مقال لكل خبر، صفحة لكل قسم، الرئيسية، sitemap، robots).
+6. **امسح الصفحات القديمة**: لو شلت أخبار قديمة من الـJSON، امسح ملفاتها `article-<id>.html` قبل الرفع (generate.py مش بيمسحها لوحدها).
+7. **ارفع**: commit + push على GitHub (ريبو `xnews-eg/xnews`)، وGitHub Pages بيبني لوحده في أقل من دقيقة.
+8. **اتأكد**: افتح اللينك https://xnews-eg.github.io/xnews/ وشوف الأخبار ظاهرة، وافتح خبر وقسم، وتأكد إن اللينكات الداخلية مفيش فيها 404.
