@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bejewelled-praline-d659e3.netlify.app/sitemap.xml
