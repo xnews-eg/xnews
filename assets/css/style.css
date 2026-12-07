@@ -1905,3 +1905,7 @@ svg {
 .logo {
   flex-direction: row-reverse;
 }
+
+.article__source{margin:22px 0 6px;font-size:14px;color:#666;border-top:1px solid #eee;padding-top:12px}
+.article__source a{color:#E01B2C;text-decoration:none;font-weight:700}
+.article__source a:hover{text-decoration:underline}

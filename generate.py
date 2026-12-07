@@ -431,7 +431,8 @@ def build_home():
   </div>
 </main>""" % dict(
         hero=hero_html(hero), latest="".join(card_html(a) for a in latest),
-        videos="".join(video_html(a) for a in videos), chev=ICON["chev"],
+        videos=("".join(video_html(a) for a in videos) if videos else
+                '<div class="empty"><strong>قسم الفيديو هيفتح قريب</strong>بنجهّز أول دفعة فيديوهات من غرفة الأخبار.</div>'), chev=ICON["chev"],
         minis="".join('<a class="mini" href="%s"><span class="mini__pill">طرايف</span>'
                       '<span class="mini__title">%s</span><span class="mini__time">%s</span></a>'
                       % (art_url(a), esc(a["title"]), time_ago(a["date"])) for a in odd_minis),
@@ -526,6 +527,7 @@ def build_article(a):
             <figcaption class="article__caption">صورة: %(credit)s</figcaption>
           </figure>
           <div class="article__body">%(body)s</div>
+          %(source_block)s
           <div class="tags">%(tags)s</div>
           <div class="share">
             <span class="share__label">شارك الخبر</span>
@@ -548,6 +550,8 @@ def build_article(a):
                    summary=esc(a["summary"]), initial=esc(a["author"][:1]), author=esc(a["author"]),
                    date=fmt_date(a["date"], True), read=read_label(a), image=a["image"],
                    credit=esc(a.get("image_credit") or "X News"), body=body_html(a),
+                   source_block=('<p class="article__source">المصدر: <a href="%s" target="_blank" rel="noopener nofollow">%s</a></p>'
+                                 % (esc(a["source_url"]), esc(a.get("source") or "المصدر")) if a.get("source_url") else ""),
                    tags="".join('<a href="search.html?q=%s">#%s</a>' % (esc(t.replace(" ", "_")), esc(t.replace(" ", "_")))
                                 for t in a.get("tags", [])),
                    share=share_txt, enc_url=esc(url), related="".join(card_html(x) for x in related),
