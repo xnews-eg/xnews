@@ -79,3 +79,9 @@ python3 generate.py          # يبني 30 صفحة: index.html + article-<id>.h
 6. **امسح الصفحات القديمة**: لو شلت أخبار قديمة من الـJSON، امسح ملفاتها `article-<id>.html` قبل الرفع (generate.py مش بيمسحها لوحدها).
 7. **ارفع**: commit + push على GitHub (ريبو `xnews-eg/xnews`)، وGitHub Pages بيبني لوحده في أقل من دقيقة.
 8. **اتأكد**: افتح اللينك https://xnews-eg.github.io/xnews/ وشوف الأخبار ظاهرة، وافتح خبر وقسم، وتأكد إن اللينكات الداخلية مفيش فيها 404.
+
+## ملاحظة عن الرفع (GitHub)
+الـpush بيتم عبر SSH بـdeploy key مؤقت على الريبو نفسه (مش personal access token، لأن الـtokens بتنتهي/بتترفض).
+الطريقة: اعمل مفتاح `ssh-keygen -t ed25519`، ضيف المفتاح العام من صفحة `Settings → Deploy keys → Add deploy key` مع تعليم «Allow write access» (الصفحة بتطلب تأكيد الباسورد بتاع الحساب)، وبعدها:
+`git push ssh://git@github.com/xnews-eg/xnews.git main` مع `GIT_SSH_COMMAND="ssh -i <private-key>"`.
+بعد الرفع، امسح الـdeploy key من نفس الصفحة، ومتحطش أي مفتاح خاص أو توكن في الريبو.
