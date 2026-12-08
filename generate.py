@@ -312,7 +312,7 @@ def shell(title, desc, canonical, og_image, og_type, body, active_key):
       <div class="footer__col"><h4>عن الموقع</h4>
         <a href="about.html">من نحن</a><a href="privacy.html">سياسة الخصوصية</a>
         <a href="contact.html">اتصل بنا</a><a href="contact.html">الإعلان معنا</a>
-        <a href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a>
+        <a dir="ltr" href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a>
       </div>
     </div>
     <div class="footer__bottom">
@@ -608,12 +608,12 @@ CONTACT_BODY = """<main class="page" id="main">
       <p>عندك خبر، تصحيح، أو عايز تعلن معانا؟ البريد الرسمي هو وسيلة التواصل الوحيدة مع تحرير X News.</p>
     </div>
     <div class="contact-grid">
-      <div class="contact-card"><span>البريد الإلكتروني</span><strong><a href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a></strong></div>
-      <div class="contact-card"><span>الإعلان والرعاية</span><strong><a href="mailto:doma0150754@gmail.com">نفس البريد الرسمي</a></strong></div>
+      <div class="contact-card"><span>البريد الإلكتروني</span><strong><a dir="ltr" href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a></strong></div>
+      <div class="contact-card"><span>الإعلان والرعاية</span><strong><a dir="ltr" href="mailto:doma0150754@gmail.com">نفس البريد الرسمي</a></strong></div>
     </div>
     <div class="form-card">
       <h2>راسلنا على الإيميل</h2>
-      <p>كل الرسائل بتيجي على البريد الرسمي: <a href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a>. نموذج إرسال جوه الموقع هيتضاف بعدين، لكن الإيميل شغّال من دلوقتي.</p>
+      <p>كل الرسائل بتيجي على البريد الرسمي: <a dir="ltr" href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a> نموذج إرسال جوه الموقع هيتضاف بعدين، لكن الإيميل شغّال من دلوقتي.</p>
       <p class="form-note">لو عندك خبر عاجل أو تصحيح، اكتب نوع الرسالة في عنوان الإيميل (خبر / تصحيح / إعلان).</p>
     </div>
   </div>
@@ -635,9 +635,9 @@ PRIVACY_BODY = """<main class="page" id="main">
       <h2>روابط لمواقع تانية</h2>
       <p>بعض الأخبار بتحتوي روابط لمواقع خارجية. إحنا مش مسؤولين عن سياسة الخصوصية في المواقع دي.</p>
       <h2>حقوقك</h2>
-      <p>لو عايز تعرف إيه البيانات المسجلة عنك أو تطلب حذف بريدك، ابعتلنا على البريد الرسمي <a href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a>.</p>
+      <p>لو عايز تعرف إيه البيانات المسجلة عنك أو تطلب حذف بريدك، ابعتلنا على البريد الرسمي <a dir="ltr" href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a></p>
       <h2>التواصل</h2>
-      <p>لأي سؤال عن الخصوصية أو البيانات في الموقع، وسيلة التواصل الرسمية هي الإيميل: <a href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a>. صفحة <a href="contact.html">اتصل بنا</a> فيها نفس البيانات.</p>
+      <p>لأي سؤال عن الخصوصية أو البيانات في الموقع، وسيلة التواصل الرسمية هي الإيميل: <a dir="ltr" href="mailto:doma0150754@gmail.com">doma0150754@gmail.com</a> صفحة <a href="contact.html">اتصل بنا</a> فيها نفس البيانات.</p>
       <h2>الصور</h2>
       <p>الصور المستخدمة صور حرة من Wikimedia Commons وPexels، ومكتوب مصدر وترخيص كل صورة تحت الخبر.</p>
     </div>
