@@ -240,5 +240,41 @@
   "artist": "Alexander Corkhill",
   "license": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Bolt_Food_courier_with_delivery_bag.jpg"
+ },
+ "siegmund": {
+  "file": "File:(2026) AfD Ulrich Siegmund 160024148.jpg",
+  "artist": "Roy Zuo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:(2026)_AfD_Ulrich_Siegmund_160024148.jpg"
+ },
+ "state-dept": {
+  "file": "File:Exterior of the United States Department of State Harry S. Truman Building, Washington, D.C., spring 2024 - 12.jpg",
+  "artist": "U.S. Department of State",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_12.jpg"
+ },
+ "fuel-pump": {
+  "file": "File:Yellow Gas Pump - E86 and 86 Eco Unleaded (54558253711).jpg",
+  "artist": "Tony Webster",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yellow_Gas_Pump_-_E86_and_86_Eco_Unleaded_(54558253711).jpg"
+ },
+ "chiwan-port": {
+  "file": "File:Chiwan Container Terminal 2006.jpg",
+  "artist": "Niels Johannes",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chiwan_Container_Terminal_2006.jpg"
+ },
+ "roman-carina": {
+  "file": "NASA — Carina Nebula Complex (Roman first images)",
+  "artist": "NASA, STScI, Caltech/IPAC",
+  "license": "Public domain",
+  "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+ },
+ "landtag": {
+  "file": "File:Magdeburg, Landtag von Sachsen-Anhalt,Magdeburg, Domplatz.jpg",
+  "artist": "Peter H. Feist",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Landtag_von_Sachsen-Anhalt,Magdeburg,_Domplatz.jpg"
  }
 }

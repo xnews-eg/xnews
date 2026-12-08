@@ -1909,3 +1909,131 @@ svg {
 .article__source{margin:22px 0 6px;font-size:14px;color:#666;border-top:1px solid #eee;padding-top:12px}
 .article__source a{color:#E01B2C;text-decoration:none;font-weight:700}
 .article__source a:hover{text-decoration:underline}
+
+/* ==========================================================================
+   أسعار العملات والذهب
+   ========================================================================== */
+.prices {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px 12px;
+  margin: 18px 0 22px;
+  box-shadow: var(--shadow);
+}
+.prices__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.prices__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.prices__title::before {
+  content: "";
+  width: 4px;
+  height: 18px;
+  border-radius: 2px;
+  background: var(--red);
+}
+.prices__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--red);
+  text-decoration: none;
+}
+.prices__more svg { width: 16px; height: 16px; }
+.prices__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+.prices__grid--gold { margin-top: 10px; }
+.pcard {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--soft);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pcard__name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted-2);
+}
+.pcard__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+.pcard__k { font-size: 12px; color: var(--muted); }
+.pcard__v {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.pcard__v--big { font-size: 19px; }
+.pcard--gold {
+  background: var(--beige);
+  border-color: var(--beige-line);
+}
+.pcard--gold .pcard__name { color: #8a6b2f; }
+.pcard__unit { font-size: 11px; color: var(--muted); }
+.prices__note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.prices__note a { color: var(--red-dark); }
+
+.prices-page { margin-bottom: 18px; }
+.ptable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-variant-numeric: tabular-nums;
+}
+.ptable th,
+.ptable td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  font-size: 14px;
+}
+.ptable th {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--muted-2);
+  background: var(--soft);
+}
+.ptable td { color: var(--text); font-weight: 700; }
+.ptable tr:last-child td { border-bottom: 0; }
+.pt-name { font-weight: 800; color: var(--ink); }
+.pt-code { color: var(--muted); font-size: 12px; font-weight: 600; }
+.prices-text {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--text);
+}
+@media (max-width: 640px) {
+  .prices__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pcard__v { font-size: 14px; }
+  .pcard__v--big { font-size: 17px; }
+}

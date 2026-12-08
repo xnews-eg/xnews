@@ -1,0 +1,27 @@
+{
+ "updated_at": "2026-12-08T14:58:00+02:00",
+ "updated_label": "8 ديسمبر 2026 — 2:58 م",
+ "currency": {
+  "source": "البنك المركزي المصري",
+  "url": "https://www.cbe.org.eg/ar/economic-research/statistics/exchange-rates",
+  "note": "متوسط أسعار السوق بالجنيه المصري — بيانات 7 ديسمبر 2026، والصفحة محدثة 8 ديسمبر 2026"
+ },
+ "gold": {
+  "source": "جولد بيليون (Gold Bullion Egypt)",
+  "url": "https://goldbullioneg.com/",
+  "note": "سعر الشراء من المحل، تحديث لحظي"
+ },
+ "currencies": [
+  {"code": "USD", "name": "الدولار الأمريكي", "buy": 53.97, "sell": 54.07},
+  {"code": "EUR", "name": "اليورو", "buy": 58.38, "sell": 58.82},
+  {"code": "SAR", "name": "الريال السعودي", "buy": 14.38, "sell": 14.41},
+  {"code": "AED", "name": "الدرهم الإماراتي", "buy": 14.69, "sell": 14.72},
+  {"code": "GBP", "name": "الجنيه الإسترليني", "buy": 70.04, "sell": 70.40}
+ ],
+ "gold_rates": [
+  {"label": "عيار 24", "price": 6777},
+  {"label": "عيار 21", "price": 5930},
+  {"label": "عيار 18", "price": 5083},
+  {"label": "الجنيه الذهب", "price": 47440}
+ ]
+}

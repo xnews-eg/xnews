@@ -14,6 +14,9 @@ SITE = DATA["site"]
 CATS = DATA["categories"]
 ARTS = DATA["articles"]
 
+_prices_path = os.path.join(ROOT, "data/prices.json")
+PRICES = json.load(open(_prices_path, encoding="utf-8")) if os.path.exists(_prices_path) else None
+
 AR_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو",
              "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 AR_DAYS = ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"]
@@ -202,14 +205,14 @@ SIDEBAR = """      <aside class="sidebar">
 
 
 def nav_html(active_key):
-    items = [("home", "الرئيسية", "index.html")] + [(c["key"], c["label"], cat_url(c["key"])) for c in CATS]
+    items = [("home", "الرئيسية", "index.html")] + [(c["key"], c["label"], cat_url(c["key"])) for c in CATS] + [("prices", "الأسعار", "prices.html")]
     return "".join(
         '<a href="%s" class="%s">%s</a>' % (href, "is-active" if k == active_key else "", label)
         for k, label, href in items)
 
 
 def chips_html(active_key):
-    items = [("home", "الرئيسية", "index.html")] + [(c["key"], c["label"], cat_url(c["key"])) for c in CATS]
+    items = [("home", "الرئيسية", "index.html")] + [(c["key"], c["label"], cat_url(c["key"])) for c in CATS] + [("prices", "الأسعار", "prices.html")]
     return "".join(
         '<a href="%s" class="%s">%s</a>' % (href, "is-active" if k == active_key else "", label)
         for k, label, href in items)
@@ -307,6 +310,7 @@ def shell(title, desc, canonical, og_image, og_type, body, active_key):
       <div class="footer__col"><h4>الأقسام</h4>%(foot_cats)s</div>
       <div class="footer__col"><h4>المزيد</h4>
         <a href="category-trending.html">ترند</a><a href="category-odd.html">طرايف</a>
+        <a href="prices.html">أسعار العملات والذهب</a>
         <a href="category-video.html">فيديو</a><a href="category.html">كل الأخبار</a>
       </div>
       <div class="footer__col"><h4>عن الموقع</h4>
@@ -366,6 +370,62 @@ def most_read():
     return ranked_html(sorted(ARTS, key=lambda a: -(a.get("views") or 0))[:5])
 
 
+
+# ---------------------------------------------------------------- prices
+def _num(v):
+    if v is None:
+        return "—"
+    if isinstance(v, (int, float)) and abs(float(v) - round(float(v))) < 1e-9:
+        return "{:,}".format(int(round(float(v))))
+    return "{:,.2f}".format(v)
+
+
+def prices_ready():
+    return bool(PRICES and (PRICES.get("currencies") or PRICES.get("gold_rates")))
+
+
+def prices_stamp():
+    if not PRICES:
+        return "آخر تحديث غير متاح"
+    return PRICES.get("updated_label") or "آخر تحديث غير متاح"
+
+
+def prices_sources_line():
+    parts = []
+    if PRICES and PRICES.get("currency"):
+        parts.append(esc(PRICES["currency"]["source"]))
+    if PRICES and PRICES.get("gold"):
+        parts.append(esc(PRICES["gold"]["source"]))
+    return " و".join(parts)
+
+
+def prices_strip():
+    if not prices_ready():
+        return ""
+    cur = "".join(
+        '<div class="pcard">'
+        '<span class="pcard__name">%s</span>'
+        '<span class="pcard__row"><span class="pcard__k">شراء</span><span class="pcard__v">%s</span></span>'
+        '<span class="pcard__row"><span class="pcard__k">بيع</span><span class="pcard__v">%s</span></span>'
+        '</div>' % (esc(c["name"]), _num(c["buy"]), _num(c["sell"]))
+        for c in PRICES["currencies"])
+    gold = "".join(
+        '<div class="pcard pcard--gold">'
+        '<span class="pcard__name">%s</span>'
+        '<span class="pcard__v pcard__v--big">%s</span>'
+        '<span class="pcard__unit">جنيه / جرام</span>'
+        '</div>' % (esc(g["label"]), _num(g["price"]))
+        for g in PRICES["gold_rates"])
+    return """<section class="prices" aria-label="أسعار العملات والذهب">
+      <div class="prices__head">
+        <h2 class="prices__title">أسعار العملات والذهب</h2>
+        <a class="prices__more" href="prices.html">التفاصيل %(chev)s</a>
+      </div>
+      <div class="prices__grid">%(cur)s</div>
+      <div class="prices__grid prices__grid--gold">%(gold)s</div>
+      <p class="prices__note">المصدر: %(src)s — آخر تحديث: %(stamp)s. <a href="prices.html">تفاصيل ومصادر</a></p>
+    </section>""" % dict(chev=ICON["chev"], cur=cur, gold=gold, src=prices_sources_line(), stamp=esc(prices_stamp()))
+
 # ---------------------------------------------------------------- pages
 def build_home():
     arts = sorted(ARTS, key=lambda a: a["date"], reverse=True)
@@ -378,6 +438,7 @@ def build_home():
 
     body = """<main class="page" id="main">
   <div class="wrap">
+    %(prices)s
     <div class="layout">
       <div class="main-col">
         %(hero)s
@@ -425,7 +486,7 @@ def build_home():
     </div>
   </div>
 </main>""" % dict(
-        hero=hero_html(hero), latest="".join(card_html(a) for a in latest),
+        prices=prices_strip(), hero=hero_html(hero), latest="".join(card_html(a) for a in latest),
         videos=("".join(video_html(a) for a in videos) if videos else
                 '<div class="empty"><strong>قسم الفيديو هيفتح قريب</strong>بنجهّز أول دفعة فيديوهات من غرفة الأخبار.</div>'), chev=ICON["chev"],
         minis="".join('<a class="mini" href="%s"><span class="mini__pill">طرايف</span>'
@@ -645,10 +706,73 @@ PRIVACY_BODY = """<main class="page" id="main">
 </main>"""
 
 
+def build_prices():
+    if not prices_ready():
+        body = """<main class="page" id="main"><div class="wrap">
+  <div class="pagehead"><div class="breadcrumb"><a href="index.html">الرئيسية</a>%s<span>الأسعار</span></div>
+  <h1>أسعار العملات والذهب</h1><p>آخر تحديث غير متاح حاليًا.</p></div></div></main>""" % ICON["chev"]
+        return shell("الأسعار — X NEWS", "أسعار العملات والذهب في مصر.", "prices.html",
+                     "assets/img/cairo.jpg", "website", body, "prices")
+
+    cur_rows = "".join(
+        '<tr><td class="pt-name">%s</td><td class="pt-code">%s</td><td>%s</td><td>%s</td></tr>'
+        % (esc(c["name"]), esc(c["code"]), _num(c["buy"]), _num(c["sell"]))
+        for c in PRICES["currencies"])
+    gold_rows = "".join(
+        '<tr><td class="pt-name">%s</td><td>%s</td></tr>' % (esc(g["label"]), _num(g["price"]))
+        for g in PRICES["gold_rates"])
+    c = PRICES.get("currency") or {}
+    g = PRICES.get("gold") or {}
+    body = """<main class="page" id="main">
+  <div class="wrap">
+    <div class="pagehead">
+      <div class="breadcrumb"><a href="index.html">الرئيسية</a>%(chev)s<span>الأسعار</span></div>
+      <h1>أسعار العملات والذهب</h1>
+      <p>الدولار واليورو والريال والدرهم والإسترليني مقابل الجنيه، وأسعار جرام الذهب في مصر.</p>
+      <div class="pagehead__count">آخر تحديث: %(stamp)s</div>
+    </div>
+    <div class="layout">
+      <div class="main-col">
+        <section class="panel prices-page">
+          <h2 class="panel__title">أسعار العملات مقابل الجنيه المصري</h2>
+          <table class="ptable">
+            <thead><tr><th>العملة</th><th>الكود</th><th>شراء</th><th>بيع</th></tr></thead>
+            <tbody>%(cur_rows)s</tbody>
+          </table>
+          <p class="prices__note">المصدر: <a href="%(cur_url)s" target="_blank" rel="noopener nofollow">%(cur_src)s</a> — %(cur_note)s</p>
+        </section>
+        <section class="panel prices-page">
+          <h2 class="panel__title">أسعار الذهب في مصر</h2>
+          <table class="ptable">
+            <thead><tr><th>العيار</th><th>سعر الجرام بالجنيه</th></tr></thead>
+            <tbody>%(gold_rows)s</tbody>
+          </table>
+          <p class="prices__note">المصدر: <a href="%(gold_url)s" target="_blank" rel="noopener nofollow">%(gold_src)s</a> — %(gold_note)s</p>
+        </section>
+        <section class="panel prices-page">
+          <h2 class="panel__title">ملاحظة مهمة</h2>
+          <p class="prices-text">الأسعار المعروضة استرشادية، وسعر السوق الفعلي يختلف من محل صاغة لآخر ومن بنك لبنك، ويُحسب على أساس سعر الأونصة العالمية وسعر الدولار، قبل إضافة مصنعية أو رسوم. تأكد من السعر داخل المحل أو البنك قبل أي تعامل.</p>
+          <p class="prices-text">يتم تحديث الأسعار مع كل دفعة أخبار، أي أربع مرات في اليوم. وقت آخر تحديث مكتوب أعلى الصفحة وفي بلوك الرئيسية.</p>
+        </section>
+      </div>
+%(sidebar)s
+    </div>
+  </div>
+</main>""" % dict(chev=ICON["chev"], stamp=esc(prices_stamp()), cur_rows=cur_rows, gold_rows=gold_rows,
+                   cur_url=esc(c.get("url") or "#"), cur_src=esc(c.get("source") or "—"),
+                   cur_note=esc(c.get("note") or ""), gold_url=esc(g.get("url") or "#"),
+                   gold_src=esc(g.get("source") or "—"), gold_note=esc(g.get("note") or ""),
+                   sidebar=SIDEBAR % (most_read(), trends_html()))
+    return shell("أسعار العملات والذهب اليوم — X NEWS",
+                 "أسعار الدولار واليورو والريال والدرهم والإسترليني والذهب في مصر، محدثة مع كل دفعة أخبار.",
+                 "prices.html", "assets/img/cairo.jpg", "website", body, "prices")
+
+
 def main():
     out = {}
     out["index.html"] = build_home()
     out["category.html"] = build_all_news()
+    out["prices.html"] = build_prices()
     for c in CATS:
         out[cat_url(c["key"])] = build_category(c)
     for a in ARTS:
@@ -667,7 +791,7 @@ def main():
             f.write(content)
 
     # sitemap + robots
-    urls = ["index.html", "category.html", "search.html", "about.html", "contact.html", "privacy.html"]
+    urls = ["index.html", "category.html", "prices.html", "search.html", "about.html", "contact.html", "privacy.html"]
     urls += [cat_url(c["key"]) for c in CATS]
     urls += [art_url(a) for a in ARTS]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
