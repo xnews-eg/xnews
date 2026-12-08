@@ -17,6 +17,10 @@ ARTS = DATA["articles"]
 _prices_path = os.path.join(ROOT, "data/prices.json")
 PRICES = json.load(open(_prices_path, encoding="utf-8")) if os.path.exists(_prices_path) else None
 
+_videos_path = os.path.join(ROOT, "data/videos.json")
+VIDEOS = json.load(open(_videos_path, encoding="utf-8")) if os.path.exists(_videos_path) else {"items": []}
+EXT_VIDEOS = VIDEOS.get("items", [])
+
 AR_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو",
              "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 AR_DAYS = ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"]
@@ -161,6 +165,15 @@ def video_html(a):
         '<span class="vcard__time">%s</span><span class="vcard__play">%s</span>'
         '<span class="vcard__title">%s</span></a>'
     ) % (art_url(a), a["image"], esc(a["title"]), esc(a.get("duration") or "فيديو"), ICON["play"], esc(a["title"]))
+
+
+def ext_video_html(v):
+    return (
+        '<a class="vcard vcard--ext" href="%s" target="_blank" rel="noopener nofollow">'
+        '<img src="%s" alt="%s" loading="lazy" decoding="async">'
+        '<span class="vcard__src">%s</span><span class="vcard__play">%s</span>'
+        '<span class="vcard__title">%s</span></a>'
+    ) % (esc(v["url"]), esc(v["thumb"]), esc(v["title"]), esc(v["source"]), ICON["play"], esc(v["title"]))
 
 
 def ranked_html(items):
@@ -433,6 +446,7 @@ def build_home():
     rest = [a for a in arts if a["id"] != hero["id"]]
     latest = rest[:6]
     videos = [a for a in arts if a.get("video")][:3]
+    ext_videos = [] if videos else EXT_VIDEOS[:3]
     odds = [a for a in arts if a["category"] == "odd"]
     odd_big, odd_minis = odds[0], odds[1:3]
 
@@ -457,6 +471,7 @@ def build_home():
             <a class="section__more" href="category-video.html">كل الفيديوهات %(chev)s</a>
           </div>
           <div class="vgrid">%(videos)s</div>
+          %(vnote)s
         </section>
 
         <section class="section">
@@ -488,7 +503,9 @@ def build_home():
 </main>""" % dict(
         prices=prices_strip(), hero=hero_html(hero), latest="".join(card_html(a) for a in latest),
         videos=("".join(video_html(a) for a in videos) if videos else
-                '<div class="empty"><strong>قسم الفيديو هيفتح قريب</strong>بنجهّز أول دفعة فيديوهات من غرفة الأخبار.</div>'), chev=ICON["chev"],
+                ("".join(ext_video_html(v) for v in ext_videos) if ext_videos else
+                 '<div class="empty"><strong>قسم الفيديو هيفتح قريب</strong>بنجهّز أول دفعة فيديوهات من غرفة الأخبار.</div>')),
+        vnote=('<p class="vnote">%s</p>' % esc(VIDEOS.get("note", ""))) if ext_videos else "", chev=ICON["chev"],
         minis="".join('<a class="mini" href="%s"><span class="mini__pill">طرايف</span>'
                       '<span class="mini__title">%s</span><span class="mini__time">%s</span></a>'
                       % (art_url(a), esc(a["title"]), time_ago(a["date"])) for a in odd_minis),
@@ -511,6 +528,12 @@ def build_category(cat):
                  '<div class="grid">%s</div></section>') % (ICON["chev"], "".join(card_html(a) for a in others))
     grid = "".join(card_html(a) for a in arts) if arts else \
         '<div class="empty"><strong>مفيش أخبار هنا لسه</strong>القسم ده فاضي حاليًا.</div>'
+    count_txt = plural(len(arts), "خبر واحد", "خبران", "أخبار", "خبرًا")
+    if cat["key"] == "video" and EXT_VIDEOS:
+        grid = '<div class="vgrid">%s</div><p class="vnote">%s</p>' % (
+            "".join(ext_video_html(v) for v in EXT_VIDEOS), esc(VIDEOS.get("note", "")))
+        count_txt = plural(len(EXT_VIDEOS), "فيديو واحد", "فيديوهان", "فيديوهات", "فيديو")
+        extra = ""
 
     body = """<main class="page" id="main">
   <div class="wrap">
@@ -529,10 +552,10 @@ def build_category(cat):
     </div>
   </div>
 </main>""" % dict(chev=ICON["chev"], title=esc(cat["title"]), desc=esc(cat["desc"]),
-                   count=plural(len(arts), "خبر واحد", "خبران", "أخبار", "خبرًا"),
+                   count=count_txt,
                    grid=grid, extra=extra, sidebar=SIDEBAR % (most_read(), trends_html()))
     return shell(cat["title"] + " — X NEWS", cat["desc"], cat_url(cat["key"]),
-                 (arts[0]["image"] if arts else "assets/img/cairo.jpg"), "website", body, cat["key"])
+                 (arts[0]["image"] if arts else (EXT_VIDEOS[0]["thumb"] if cat["key"] == "video" and EXT_VIDEOS else "assets/img/cairo.jpg")), "website", body, cat["key"])
 
 
 def build_all_news():
