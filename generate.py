@@ -529,7 +529,9 @@ def build_category(cat):
     grid = "".join(card_html(a) for a in arts) if arts else \
         '<div class="empty"><strong>مفيش أخبار هنا لسه</strong>القسم ده فاضي حاليًا.</div>'
     count_txt = plural(len(arts), "خبر واحد", "خبران", "أخبار", "خبرًا")
+    gridcls = "grid"
     if cat["key"] == "video" and EXT_VIDEOS:
+        gridcls = "videopage"
         grid = '<div class="vgrid">%s</div><p class="vnote">%s</p>' % (
             "".join(ext_video_html(v) for v in EXT_VIDEOS), esc(VIDEOS.get("note", "")))
         count_txt = plural(len(EXT_VIDEOS), "فيديو واحد", "فيديوهان", "فيديوهات", "فيديو")
@@ -545,7 +547,7 @@ def build_category(cat):
     </div>
     <div class="layout">
       <div class="main-col">
-        <div class="grid">%(grid)s</div>
+        <div class="%(gridcls)s">%(grid)s</div>
         %(extra)s
       </div>
 %(sidebar)s
@@ -553,7 +555,7 @@ def build_category(cat):
   </div>
 </main>""" % dict(chev=ICON["chev"], title=esc(cat["title"]), desc=esc(cat["desc"]),
                    count=count_txt,
-                   grid=grid, extra=extra, sidebar=SIDEBAR % (most_read(), trends_html()))
+                   grid=grid, gridcls=gridcls, extra=extra, sidebar=SIDEBAR % (most_read(), trends_html()))
     return shell(cat["title"] + " — X NEWS", cat["desc"], cat_url(cat["key"]),
                  (arts[0]["image"] if arts else (EXT_VIDEOS[0]["thumb"] if cat["key"] == "video" and EXT_VIDEOS else "assets/img/cairo.jpg")), "website", body, cat["key"])
 
