@@ -283,5 +283,37 @@
  "egp-pound.jpg": "Wikimedia Commons — Public domain — Egyptian Central Bank",
  "egy-stadium.jpg": "Wikimedia Commons — Public domain — Crosskimo",
  "karnak-temple.jpg": "Wikimedia Commons — CC BY 4.0 — Vyacheslav Argenberg",
- "strait-hormuz.jpg": "Wikimedia Commons — Public domain — U.S. Air Force"
+ "strait-hormuz.jpg": "Wikimedia Commons — Public domain — U.S. Air Force",
+ "beirut-protests": {
+  "file": "File:Grand serail solidere 4.jpg",
+  "artist": "Elie plus",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_serail_solidere_4.jpg",
+  "width": 1280,
+  "height": 853
+ },
+ "airport-board": {
+  "file": "File:Departure Board at Christchurch airport.jpg",
+  "artist": "Archives New Zealand",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Departure_Board_at_Christchurch_airport.jpg",
+  "width": 1024,
+  "height": 768
+ },
+ "tehran-skyline": {
+  "file": "File:North of Tehran Skyline view.jpg",
+  "artist": "Ninara",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+  "width": 1280,
+  "height": 853
+ },
+ "saqqara-djoser": {
+  "file": "File:Pyramid of Djoser 2010.jpg",
+  "artist": "Wknight94",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg",
+  "width": 1280,
+  "height": 960
+ }
 }
