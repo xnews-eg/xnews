@@ -371,5 +371,45 @@
   "page": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panorama_at_sunset.jpg",
   "width": 4000,
   "height": 2248
+ },
+ "eritrea": {
+  "file": "File:Asmara Montage.jpg",
+  "artist": "Jeff531",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Asmara_Montage.jpg",
+  "width": 1267,
+  "height": 2007
+ },
+ "campnou": {
+  "file": "File:2014. Camp Nou. Més que un club. Barcelona B40.jpg",
+  "artist": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg",
+  "width": 5240,
+  "height": 2732
+ },
+ "sudan": {
+  "file": "File:60th Road -Khartoum -Sudan-1.JPG",
+  "artist": "ASIM",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:60th_Road_-Khartoum_-Sudan-1.JPG",
+  "width": 3840,
+  "height": 2160
+ },
+ "syria-army": {
+  "file": "File:Damascus, Syria, Panorama at sunset.jpg",
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panorama_at_sunset.jpg",
+  "width": 4000,
+  "height": 2248
+ },
+ "egypt-court": {
+  "file": "File:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+  "artist": "Joe Gratz",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+  "width": 2160,
+  "height": 1440
  }
 }
