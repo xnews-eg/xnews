@@ -315,5 +315,37 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg",
   "width": 1280,
   "height": 960
+ },
+ "taxi": {
+  "file": "File:Egyptian taxi (2700309831).jpg",
+  "artist": "Simona Scolari",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Egyptian_taxi_(2700309831).jpg",
+  "width": 2048,
+  "height": 1536
+ },
+ "refinery": {
+  "file": "File:Altona Oil Refinery Victoria.jpg",
+  "artist": "Sgroey",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Altona_Oil_Refinery_Victoria.jpg",
+  "width": 2223,
+  "height": 951
+ },
+ "clinic": {
+  "file": "File:A One Medical clinic in Bethesda, Maryland 01.jpg",
+  "artist": "Harrison Keely",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_One_Medical_clinic_in_Bethesda,_Maryland_01.jpg",
+  "width": 4032,
+  "height": 3024
+ },
+ "putin": {
+  "file": "File:Meeting of Vladimir Putin and Emomali Rahmon in Bishkek, November 2025 (A).jpg",
+  "artist": "Official website of the President of Russia",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Meeting_of_Vladimir_Putin_and_Emomali_Rahmon_in_Bishkek,_November_2025_(A).jpg",
+  "width": 1880,
+  "height": 1160
  }
 }
