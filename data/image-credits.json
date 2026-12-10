@@ -347,5 +347,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Meeting_of_Vladimir_Putin_and_Emomali_Rahmon_in_Bishkek,_November_2025_(A).jpg",
   "width": 1880,
   "height": 1160
+ },
+ "macron": {
+  "file": "File:Emmanuel Macron prononçant un discours à l'occasion des 10 ans des Jeunes avec Macron, au Cirque d'Hiver Bouglione à Paris.jpg",
+  "artist": "Page4Pol",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_pronon%C3%A7ant_un_discours_%C3%A0_l%27occasion_des_10_ans_des_Jeunes_avec_Macron,_au_Cirque_d%27Hiver_Bouglione_%C3%A0_Paris.jpg",
+  "width": 7008,
+  "height": 3947
+ },
+ "referee": {
+  "file": "File:20121209 PSG-Juvisy - assistant referee 03.jpg",
+  "artist": "Pierre-Yves Beaudouin",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20121209_PSG-Juvisy_-_assistant_referee_03.jpg",
+  "width": 4610,
+  "height": 2342
+ },
+ "damascus": {
+  "file": "File:Damascus, Syria, Panorama at sunset.jpg",
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panorama_at_sunset.jpg",
+  "width": 4000,
+  "height": 2248
  }
 }
