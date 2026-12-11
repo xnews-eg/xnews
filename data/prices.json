@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T17:05:00+02:00",
- "updated_label": "11 ديسمبر 2026 — 5:05 م",
+ "updated_at": "2026-12-11T21:05:00+02:00",
+ "updated_label": "11 ديسمبر 2026 — 9:05 م",
  "currency": {
   "source": "البنك المركزي المصري",
   "url": "https://www.cbe.org.eg/ar/economic-research/statistics/exchange-rates",
@@ -9,7 +9,7 @@
  "gold": {
   "source": "جولد بيليون (goldbullioneg.com)",
   "url": "https://goldbullioneg.com/",
-  "note": "أسعار لحظية مساء 11 ديسمبر 2026 — سعر الشراء للجرام"
+  "note": "أسعار لحظية ليل 11 ديسمبر 2026 — سعر الشراء للجرام"
  },
  "currencies": [
   {
@@ -46,19 +46,19 @@
  "gold_rates": [
   {
    "label": "عيار 24",
-   "price": 6800
+   "price": 6777
   },
   {
    "label": "عيار 21",
-   "price": 5950
+   "price": 5930
   },
   {
    "label": "عيار 18",
-   "price": 5100
+   "price": 5083
   },
   {
    "label": "الجنيه الذهب",
-   "price": 47600
+   "price": 47440
   }
  ]
 }
