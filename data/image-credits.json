@@ -417,5 +417,21 @@
   "artist": "John Neubauer (NARA)",
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_THE_PENTAGON_AND_ONE_OF_ITS_PARKING_FIELDS_-_NARA_-_547244.jpg"
+ },
+ "prague": {
+  "file": "File:Panorama-prague-castle-2014.jpg",
+  "artist": "Jan Rybář/www.fotoguru.cz",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama-prague-castle-2014.jpg",
+  "width": 20633,
+  "height": 4997
+ },
+ "jgsdf-missile": {
+  "file": "File:13 12 032 R 自衛隊記念日 観閲式(Parade of Self-Defense Force) 76.jpg",
+  "artist": "Rikujojieitai Boueisho",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:13_12_032_R_%E8%87%AA%E8%A1%9B%E9%9A%8A%E8%A8%98%E5%BF%B5%E6%97%A5_%E8%A6%B3%E9%96%B2%E5%BC%8F(Parade_of_Self-Defense_Force)_76.jpg",
+  "width": 2048,
+  "height": 1360
  }
 }
