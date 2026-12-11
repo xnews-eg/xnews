@@ -433,5 +433,21 @@
   "page": "https://commons.wikimedia.org/wiki/File:13_12_032_R_%E8%87%AA%E8%A1%9B%E9%9A%8A%E8%A8%98%E5%BF%B5%E6%97%A5_%E8%A6%B3%E9%96%B2%E5%BC%8F(Parade_of_Self-Defense_Force)_76.jpg",
   "width": 2048,
   "height": 1360
+ },
+ "trump": {
+  "file": "File:2025 Official portraits Trump-Vance.png",
+  "artist": "U.S. Government",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:2025_Official_portraits_Trump-Vance.png",
+  "width": 1883,
+  "height": 864
+ },
+ "train": {
+  "file": "File:Cairo Rail station outside view.JPG",
+  "artist": "Johnny 201",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cairo_Rail_station_outside_view.JPG",
+  "width": 4608,
+  "height": 3456
  }
 }
