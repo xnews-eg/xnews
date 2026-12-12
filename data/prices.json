@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T17:09:21+02:00",
- "updated_label": "12 ديسمبر 2026 | آخر مراجعة 5:09 م",
+ "updated_at": "2026-12-12T21:05:09+02:00",
+ "updated_label": "12 ديسمبر 2026 | آخر مراجعة 9:05 م",
  "currency": {
   "source": "البنك المركزي المصري",
   "url": "https://www.cbe.org.eg/ar/economic-research/statistics/exchange-rates",
@@ -9,7 +9,7 @@
  "gold": {
   "source": "جولد بيليون (goldbullioneg.com)",
   "url": "https://goldbullioneg.com/",
-  "note": "سعر شراء الجرام من المحل، والجنيه الذهب سعر القطعة. القيم دون تغيير عند المراجعة."
+  "note": "سعر الشراء من المحل بالجنيه المصري. العيارات للجرام، والجنيه الذهب للقطعة."
  },
  "currencies": [
   {
@@ -46,19 +46,19 @@
  "gold_rates": [
   {
    "label": "عيار 24",
-   "price": 6794
+   "price": 6766
   },
   {
    "label": "عيار 21",
-   "price": 5945
+   "price": 5920
   },
   {
    "label": "عيار 18",
-   "price": 5096
+   "price": 5074
   },
   {
    "label": "الجنيه الذهب",
-   "price": 47560
+   "price": 47360
   }
  ]
 }

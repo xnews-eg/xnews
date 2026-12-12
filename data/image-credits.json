@@ -517,5 +517,23 @@
   "artist": "Acabashi",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Supermarket_pavement_display_Philip_Lane_Tottenham_London_England.jpg"
+ },
+ "lake-manly": {
+  "file": "File:Lake Manly from Badwater, Death Valley, Dec 2023 (1).jpg",
+  "artist": "Nomdeploom",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Manly_from_Badwater,_Death_Valley,_Dec_2023_(1).jpg"
+ },
+ "brussels": {
+  "file": "File:Grand-Place, Brussels - panorama, June 2018.jpg",
+  "artist": "Celuici",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand-Place,_Brussels_-_panorama,_June_2018.jpg"
+ },
+ "baghdad": {
+  "file": "File:A view of Baghdad from the Medical City building.jpg",
+  "artist": "Mohammed Qays",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Baghdad_from_the_Medical_City_building.jpg"
  }
 }
