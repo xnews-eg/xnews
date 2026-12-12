@@ -412,6 +412,10 @@ def prices_sources_line():
     return " و".join(parts)
 
 
+def gold_unit(g):
+    return "جنيه / قطعة" if g["label"] == "الجنيه الذهب" else "جنيه / جرام"
+
+
 def prices_strip():
     if not prices_ready():
         return ""
@@ -426,8 +430,8 @@ def prices_strip():
         '<div class="pcard pcard--gold">'
         '<span class="pcard__name">%s</span>'
         '<span class="pcard__v pcard__v--big">%s</span>'
-        '<span class="pcard__unit">جنيه / جرام</span>'
-        '</div>' % (esc(g["label"]), _num(g["price"]))
+        '<span class="pcard__unit">%s</span>'
+        '</div>' % (esc(g["label"]), _num(g["price"]), gold_unit(g))
         for g in PRICES["gold_rates"])
     return """<section class="prices" aria-label="أسعار العملات والذهب">
       <div class="prices__head">
@@ -436,8 +440,8 @@ def prices_strip():
       </div>
       <div class="prices__grid">%(cur)s</div>
       <div class="prices__grid prices__grid--gold">%(gold)s</div>
-      <p class="prices__note">المصدر: %(src)s — آخر تحديث: %(stamp)s. <a href="prices.html">تفاصيل ومصادر</a></p>
-    </section>""" % dict(chev=ICON["chev"], cur=cur, gold=gold, src=prices_sources_line(), stamp=esc(prices_stamp()))
+      <p class="prices__note">المصدر: %(src)s | %(stamp)s. %(cur_note)s <a href="prices.html">تفاصيل ومصادر</a></p>
+    </section>""" % dict(chev=ICON["chev"], cur=cur, gold=gold, src=prices_sources_line(), stamp=esc(prices_stamp()), cur_note=esc((PRICES.get("currency") or {}).get("note", "")))
 
 # ---------------------------------------------------------------- pages
 def build_home():
@@ -744,7 +748,7 @@ def build_prices():
         % (esc(c["name"]), esc(c["code"]), _num(c["buy"]), _num(c["sell"]))
         for c in PRICES["currencies"])
     gold_rows = "".join(
-        '<tr><td class="pt-name">%s</td><td>%s</td></tr>' % (esc(g["label"]), _num(g["price"]))
+        '<tr><td class="pt-name">%s</td><td>%s</td><td>%s</td></tr>' % (esc(g["label"]), _num(g["price"]), gold_unit(g))
         for g in PRICES["gold_rates"])
     c = PRICES.get("currency") or {}
     g = PRICES.get("gold") or {}
@@ -754,7 +758,7 @@ def build_prices():
       <div class="breadcrumb"><a href="index.html">الرئيسية</a>%(chev)s<span>الأسعار</span></div>
       <h1>أسعار العملات والذهب</h1>
       <p>الدولار واليورو والريال والدرهم والإسترليني مقابل الجنيه، وأسعار جرام الذهب في مصر.</p>
-      <div class="pagehead__count">آخر تحديث: %(stamp)s</div>
+      <div class="pagehead__count">%(stamp)s</div>
     </div>
     <div class="layout">
       <div class="main-col">
@@ -769,7 +773,7 @@ def build_prices():
         <section class="panel prices-page">
           <h2 class="panel__title">أسعار الذهب في مصر</h2>
           <table class="ptable">
-            <thead><tr><th>العيار</th><th>سعر الجرام بالجنيه</th></tr></thead>
+            <thead><tr><th>الذهب</th><th>السعر</th><th>الوحدة</th></tr></thead>
             <tbody>%(gold_rows)s</tbody>
           </table>
           <p class="prices__note">المصدر: <a href="%(gold_url)s" target="_blank" rel="noopener nofollow">%(gold_src)s</a> — %(gold_note)s</p>
