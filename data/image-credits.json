@@ -489,5 +489,21 @@
   "page": "https://commons.wikimedia.org/wiki/File:Al-Azhar_Mosque_(Cairo).jpg",
   "width": 982,
   "height": 1308
+ },
+ "zaporizhzhia": {
+  "file": "File:Dnipro in Zaporizhzhia - 7777777kz.jpg",
+  "artist": "7777777kz",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dnipro_in_Zaporizhzhia_-_7777777kz.jpg",
+  "width": 2048,
+  "height": 1536
+ },
+ "kickboxing": {
+  "file": "File:MenFight.jpg",
+  "artist": "12019",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:MenFight.jpg",
+  "width": 2100,
+  "height": 1566
  }
 }

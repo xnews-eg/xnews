@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T09:10:00+02:00",
- "updated_label": "12 ديسمبر 2026 — 9:10 ص",
+ "updated_at": "2026-12-12T13:10:00+02:00",
+ "updated_label": "12 ديسمبر 2026 — 1:10 م",
  "currency": {
   "source": "البنك المركزي المصري",
   "url": "https://www.cbe.org.eg/ar/economic-research/statistics/exchange-rates",
@@ -9,7 +9,7 @@
  "gold": {
   "source": "جولد بيليون (goldbullioneg.com)",
   "url": "https://goldbullioneg.com/",
-  "note": "أسعار لحظية صباح 12 ديسمبر 2026 — سعر الشراء للجرام"
+  "note": "أسعار لحظية ظهر 12 ديسمبر 2026 — سعر الشراء للجرام"
  },
  "currencies": [
   {
