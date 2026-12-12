@@ -505,5 +505,17 @@
   "page": "https://commons.wikimedia.org/wiki/File:MenFight.jpg",
   "width": 2100,
   "height": 1566
+ },
+ "luxor-hatshepsut": {
+  "file": "File:Temple of Hatshepsut, Luxor, Egypt.jpg",
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut,_Luxor,_Egypt.jpg"
+ },
+ "london-grocery": {
+  "file": "File:Supermarket pavement display Philip Lane Tottenham London England.jpg",
+  "artist": "Acabashi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Supermarket_pavement_display_Philip_Lane_Tottenham_London_England.jpg"
  }
 }
