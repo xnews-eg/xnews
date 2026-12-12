@@ -465,5 +465,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Liverpool_FC_(UEFA_Champions_League_10.Dezember_2019)_08.jpg",
   "width": 1115,
   "height": 805
+ },
+ "milwaukee": {
+  "file": "File:2022 Wisconsin State Fair 21 (view of downtown Milwaukee from Wonderfair Wheel).jpg",
+  "artist": "Michael Barera",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2022_Wisconsin_State_Fair_21_(view_of_downtown_Milwaukee_from_Wonderfair_Wheel).jpg",
+  "width": 6000,
+  "height": 4000
+ },
+ "belgrade": {
+  "file": "File:Airport City, Belgrade 26.jpg",
+  "artist": "Lessormore",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Airport_City,_Belgrade_26.jpg",
+  "width": 3008,
+  "height": 5344
+ },
+ "azhar": {
+  "file": "File:Al-Azhar Mosque (Cairo).jpg",
+  "artist": "Виктор Пинчук",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Al-Azhar_Mosque_(Cairo).jpg",
+  "width": 982,
+  "height": 1308
  }
 }
