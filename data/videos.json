@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-13T13:05:00+02:00",
+ "updated": "2026-12-13T17:05:00+02:00",
  "note": "فيديوهات من قنوات المصدر، بنعرضها كلينك مع اسم القناة. مفيش تحميل ولا إعادة رفع لأي فيديو مش بتاعنا.",
  "items": [
+  {
+   "title": "إيران تقر عطلة استثنائية لمؤسساتها ومدارسها.. ما السبب؟",
+   "source": "الجزيرة",
+   "url": "https://www.youtube.com/watch?v=_ztCUzGPvIE",
+   "thumb": "https://i.ytimg.com/vi/_ztCUzGPvIE/hqdefault.jpg"
+  },
   {
    "title": "لماذا تخشى أميركا من «صاروخ سارمات» الروسي؟",
    "source": "المشهد",
@@ -13,12 +19,6 @@
    "source": "العربية",
    "url": "https://www.youtube.com/watch?v=LqHnlGMe_lM",
    "thumb": "https://i.ytimg.com/vi/LqHnlGMe_lM/hqdefault.jpg"
-  },
-  {
-   "title": "وصول رئيس الوزراء البلجيكي إلى القصر لتقديم استقالته",
-   "source": "News Central",
-   "url": "https://www.youtube.com/watch?v=p7_iPR_SWU8",
-   "thumb": "https://i.ytimg.com/vi/p7_iPR_SWU8/hqdefault.jpg"
   },
   {
    "title": "آيزنكوت في مواجهة إرث نتنياهو.. هل يتغير نهج إسرائيل؟",

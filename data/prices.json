@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T13:05:00+02:00",
- "updated_label": "13 ديسمبر 2026 | آخر مراجعة 1:05 م",
+ "updated_at": "2026-12-13T17:05:00+02:00",
+ "updated_label": "13 ديسمبر 2026 | آخر مراجعة 5:05 م",
  "currency": {
   "source": "البنك المركزي المصري",
   "url": "https://www.cbe.org.eg/ar/economic-research/statistics/exchange-rates",
@@ -46,19 +46,19 @@
  "gold_rates": [
   {
    "label": "عيار 24",
-   "price": 6754
+   "price": 6743
   },
   {
    "label": "عيار 21",
-   "price": 5910
+   "price": 5900
   },
   {
    "label": "عيار 18",
-   "price": 5066
+   "price": 5057
   },
   {
    "label": "الجنيه الذهب",
-   "price": 47280
+   "price": 47200
   }
  ]
 }

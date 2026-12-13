@@ -591,5 +591,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Illuminated_hot_air_balloon.jpg",
   "width": 2592,
   "height": 3888
+ },
+ "new-power": {
+  "file": "File:Transmission Lines at Sunset.jpg",
+  "artist": "Kkiefuik\n\n This photo was taken with Canon EOS 90D",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Transmission_Lines_at_Sunset.jpg",
+  "width": 6960,
+  "height": 4640
+ },
+ "new-kaaba": {
+  "file": "File:Supplicating Pilgrim at Masjid Al Haram. Mecca, Saudi Arabia.jpg",
+  "artist": "Ali Mansuri",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Supplicating_Pilgrim_at_Masjid_Al_Haram._Mecca,_Saudi_Arabia.jpg",
+  "width": 1600,
+  "height": 1200
+ },
+ "new-zoo": {
+  "file": "File:Giza Zoo by Hatem Moushir 35.JPG",
+  "artist": "Hatem Moushir",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Giza_Zoo_by_Hatem_Moushir_35.JPG",
+  "width": 4288,
+  "height": 3216
  }
 }
