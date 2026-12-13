@@ -403,13 +403,47 @@ def prices_stamp():
     return PRICES.get("updated_label") or "آخر تحديث غير متاح"
 
 
+def _rate(v):
+    if v is None:
+        return "—"
+    return "{:,.2f}".format(float(v))
+
+
+def bank_usd():
+    return (PRICES or {}).get("bank_usd") or {}
+
+
+def _ar_time(t):
+    try:
+        h, m = [int(x) for x in str(t).split(":")[:2]]
+    except Exception:
+        return str(t or "")
+    suffix = "ص" if h < 12 else "م"
+    h12 = h % 12 or 12
+    return "%d:%02d %s" % (h12, m, suffix)
+
+
+def bank_usd_time():
+    bu = bank_usd()
+    if not bu:
+        return ""
+    return _ar_time(bu.get("updated_time"))
+
+
+def other_currencies():
+    return [c for c in (PRICES or {}).get("currencies", []) if c.get("code") != "USD"]
+
+
 def prices_sources_line():
     parts = []
+    bu = bank_usd()
+    if bu:
+        parts.append(esc(bu.get("source") or ""))
     if PRICES and PRICES.get("currency"):
         parts.append(esc(PRICES["currency"]["source"]))
     if PRICES and PRICES.get("gold"):
         parts.append(esc(PRICES["gold"]["source"]))
-    return " و".join(parts)
+    return " و".join([p for p in parts if p])
 
 
 def gold_unit(g):
@@ -419,13 +453,29 @@ def gold_unit(g):
 def prices_strip():
     if not prices_ready():
         return ""
-    cur = "".join(
-        '<div class="pcard">'
-        '<span class="pcard__name">%s</span>'
-        '<span class="pcard__row"><span class="pcard__k">شراء</span><span class="pcard__v">%s</span></span>'
-        '<span class="pcard__row"><span class="pcard__k">بيع</span><span class="pcard__v">%s</span></span>'
-        '</div>' % (esc(c["name"]), _num(c["buy"]), _num(c["sell"]))
-        for c in PRICES["currencies"])
+    cards = []
+    bu = bank_usd()
+    if bu:
+        cards.append(
+            '<div class="pcard pcard--fx">'
+            '<span class="pcard__name">الدولار في البنوك</span>'
+            '<span class="pcard__row"><span class="pcard__k">شراء</span><span class="pcard__v">%s – %s</span></span>'
+            '<span class="pcard__row"><span class="pcard__k">بيع</span><span class="pcard__v">%s – %s</span></span>'
+            '<span class="pcard__unit">الأكثر شيوعًا %s / %s · %s</span>'
+            '</div>' % (_rate(bu.get("buy_min")), _rate(bu.get("buy_max")),
+                         _rate(bu.get("sell_min")), _rate(bu.get("sell_max")),
+                         _rate((bu.get("typical") or {}).get("buy")), _rate((bu.get("typical") or {}).get("sell")),
+                         esc(bank_usd_time())))
+    cbe_date = esc(((PRICES.get("currency") or {}).get("data_date")) or "")
+    for c in other_currencies():
+        cards.append(
+            '<div class="pcard">'
+            '<span class="pcard__name">%s</span>'
+            '<span class="pcard__row"><span class="pcard__k">شراء</span><span class="pcard__v">%s</span></span>'
+            '<span class="pcard__row"><span class="pcard__k">بيع</span><span class="pcard__v">%s</span></span>'
+            '<span class="pcard__unit">%s</span>'
+            '</div>' % (esc(c["name"]), _num(c["buy"]), _num(c["sell"]), ("متوسط المركزي — " + cbe_date) if cbe_date else "متوسط المركزي"))
+    cur = "".join(cards)
     gold = "".join(
         '<div class="pcard pcard--gold">'
         '<span class="pcard__name">%s</span>'
@@ -433,6 +483,7 @@ def prices_strip():
         '<span class="pcard__unit">%s</span>'
         '</div>' % (esc(g["label"]), _num(g["price"]), gold_unit(g))
         for g in PRICES["gold_rates"])
+    note = "الدولار: أسعار شراء وبيع البنوك حتى %s. بقية العملات: متوسط البنك المركزي، بيانات %s." % (esc(bank_usd_time()), esc(cbe_date))
     return """<section class="prices" aria-label="أسعار العملات والذهب">
       <div class="prices__head">
         <h2 class="prices__title">أسعار العملات والذهب</h2>
@@ -440,8 +491,8 @@ def prices_strip():
       </div>
       <div class="prices__grid">%(cur)s</div>
       <div class="prices__grid prices__grid--gold">%(gold)s</div>
-      <p class="prices__note">المصدر: %(src)s | %(stamp)s. %(cur_note)s <a href="prices.html">تفاصيل ومصادر</a></p>
-    </section>""" % dict(chev=ICON["chev"], cur=cur, gold=gold, src=prices_sources_line(), stamp=esc(prices_stamp()), cur_note=esc((PRICES.get("currency") or {}).get("note", "")))
+      <p class="prices__note">المصدر: %(src)s | %(stamp)s. %(note)s <a href="prices.html">تفاصيل ومصادر</a></p>
+    </section>""" % dict(chev=ICON["chev"], cur=cur, gold=gold, src=prices_sources_line(), stamp=esc(prices_stamp()), note=note)
 
 # ---------------------------------------------------------------- pages
 def build_home():
@@ -743,10 +794,32 @@ def build_prices():
         return shell("الأسعار — X NEWS", "أسعار العملات والذهب في مصر.", "prices.html",
                      "assets/img/cairo.jpg", "website", body, "prices")
 
+    bu = bank_usd()
+    bank_rows = "".join(
+        '<tr><td class="pt-name">%s</td><td>%s</td><td>%s</td><td>%s</td></tr>'
+        % (esc(b.get("name")), _rate(b.get("buy")), _rate(b.get("sell")), esc(_ar_time(b.get("time"))))
+        for b in (bu.get("banks") or []))
+    bank_panel = ""
+    if bu:
+        bank_panel = """        <section class="panel prices-page">
+          <h2 class="panel__title">الدولار في البنوك</h2>
+          <p class="prices-text">شراء من %(bmin)s إلى %(bmax)s، وبيع من %(smin)s إلى %(smax)s. السعر الأكثر شيوعًا بين البنوك %(tb)s للشراء و%(ts)s للبيع، في %(n)s بنكًا. آخر تحديث %(time)s.</p>
+          <table class="ptable">
+            <thead><tr><th>البنك</th><th>شراء</th><th>بيع</th><th>آخر تحديث</th></tr></thead>
+            <tbody>%(rows)s</tbody>
+          </table>
+          <p class="prices__note">المصدر: <a href="%(url)s" target="_blank" rel="noopener nofollow">%(src)s</a> — %(note)s</p>
+        </section>
+""" % dict(bmin=_rate(bu.get("buy_min")), bmax=_rate(bu.get("buy_max")), smin=_rate(bu.get("sell_min")),
+           smax=_rate(bu.get("sell_max")), tb=_rate((bu.get("typical") or {}).get("buy")),
+           ts=_rate((bu.get("typical") or {}).get("sell")), n=esc(str(bu.get("banks_count") or len(bu.get("banks") or []))),
+           time=esc(bank_usd_time()), rows=bank_rows, url=esc(bu.get("url") or "#"),
+           src=esc(bu.get("source") or "—"), note=esc(bu.get("note") or ""))
+
     cur_rows = "".join(
         '<tr><td class="pt-name">%s</td><td class="pt-code">%s</td><td>%s</td><td>%s</td></tr>'
         % (esc(c["name"]), esc(c["code"]), _num(c["buy"]), _num(c["sell"]))
-        for c in PRICES["currencies"])
+        for c in other_currencies())
     gold_rows = "".join(
         '<tr><td class="pt-name">%s</td><td>%s</td><td>%s</td></tr>' % (esc(g["label"]), _num(g["price"]), gold_unit(g))
         for g in PRICES["gold_rates"])
@@ -757,13 +830,14 @@ def build_prices():
     <div class="pagehead">
       <div class="breadcrumb"><a href="index.html">الرئيسية</a>%(chev)s<span>الأسعار</span></div>
       <h1>أسعار العملات والذهب</h1>
-      <p>الدولار واليورو والريال والدرهم والإسترليني مقابل الجنيه، وأسعار جرام الذهب في مصر.</p>
+      <p>الدولار بأسعار البنوك لحظيًا، وبقية العملات بمتوسط البنك المركزي، وأسعار جرام الذهب في مصر.</p>
       <div class="pagehead__count">%(stamp)s</div>
     </div>
     <div class="layout">
       <div class="main-col">
-        <section class="panel prices-page">
-          <h2 class="panel__title">أسعار العملات مقابل الجنيه المصري</h2>
+%(bank_panel)s        <section class="panel prices-page">
+          <h2 class="panel__title">بقية العملات مقابل الجنيه المصري</h2>
+          <p class="prices-text">متوسط البنك المركزي المصري — بيانات %(cdate)s.</p>
           <table class="ptable">
             <thead><tr><th>العملة</th><th>الكود</th><th>شراء</th><th>بيع</th></tr></thead>
             <tbody>%(cur_rows)s</tbody>
@@ -780,20 +854,20 @@ def build_prices():
         </section>
         <section class="panel prices-page">
           <h2 class="panel__title">ملاحظة مهمة</h2>
-          <p class="prices-text">الأسعار المعروضة استرشادية، وسعر السوق الفعلي يختلف من محل صاغة لآخر ومن بنك لبنك، ويُحسب على أساس سعر الأونصة العالمية وسعر الدولار، قبل إضافة مصنعية أو رسوم. تأكد من السعر داخل المحل أو البنك قبل أي تعامل.</p>
+          <p class="prices-text">سعر الدولار المعروض هو أسعار شراء وبيع البنوك المصرية وقت آخر تحديث، ويختلف من بنك لآخر، أما بقية العملات فهي متوسط البنك المركزي المصري الذي يصدر بياناته بتأخير. أسعار الذهب استرشادية وتختلف من محل صاغة لآخر، وتُحسب على أساس سعر الأونصة العالمية وسعر الدولار قبل إضافة مصنعية أو رسوم.</p>
           <p class="prices-text">يتم تحديث الأسعار مع كل دفعة أخبار، أي أربع مرات في اليوم. وقت آخر تحديث مكتوب أعلى الصفحة وفي بلوك الرئيسية.</p>
         </section>
       </div>
 %(sidebar)s
     </div>
   </div>
-</main>""" % dict(chev=ICON["chev"], stamp=esc(prices_stamp()), cur_rows=cur_rows, gold_rows=gold_rows,
-                   cur_url=esc(c.get("url") or "#"), cur_src=esc(c.get("source") or "—"),
+</main>""" % dict(chev=ICON["chev"], stamp=esc(prices_stamp()), bank_panel=bank_panel, cur_rows=cur_rows, gold_rows=gold_rows,
+                   cdate=esc(c.get("data_date") or ""), cur_url=esc(c.get("url") or "#"), cur_src=esc(c.get("source") or "—"),
                    cur_note=esc(c.get("note") or ""), gold_url=esc(g.get("url") or "#"),
                    gold_src=esc(g.get("source") or "—"), gold_note=esc(g.get("note") or ""),
                    sidebar=SIDEBAR % (most_read(), trends_html()))
     return shell("أسعار العملات والذهب اليوم — X NEWS",
-                 "أسعار الدولار واليورو والريال والدرهم والإسترليني والذهب في مصر، محدثة مع كل دفعة أخبار.",
+                 "أسعار الدولار في البنوك لحظيًا، ومتوسط البنك المركزي لبقية العملات، وأسعار الذهب في مصر، محدثة مع كل دفعة أخبار.",
                  "prices.html", "assets/img/cairo.jpg", "website", body, "prices")
 
 

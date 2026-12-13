@@ -1994,6 +1994,15 @@ svg {
 }
 .pcard--gold .pcard__name { color: #8a6b2f; }
 .pcard__unit { font-size: 11px; color: var(--muted); }
+.pcard--fx {
+  background: #fff;
+  border-color: var(--brand, #c62828);
+  border-width: 2px;
+}
+.pcard--fx .pcard__name { color: var(--brand, #c62828); }
+.pcard--fx .pcard__v { font-size: 14px; }
+.pcard--fx .pcard__unit { font-size: 11px; line-height: 1.5; }
+
 .prices__note {
   margin: 10px 0 0;
   font-size: 12px;
