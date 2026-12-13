@@ -615,5 +615,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Giza_Zoo_by_Hatem_Moushir_35.JPG",
   "width": 4288,
   "height": 3216
+ },
+ "new-heli": {
+  "file": "File:An Army CH-47 Chinook helicopter during a training exercise (210120-A-II094-096M).jpg",
+  "artist": "Elena Baladelli (according to Exif data)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:An_Army_CH-47_Chinook_helicopter_during_a_training_exercise_(210120-A-II094-096M).jpg",
+  "width": 4256,
+  "height": 2832
+ },
+ "new-market": {
+  "file": "File:Joachim Beuckelaer - The Four Elements- Earth - Google Art Project.jpg",
+  "artist": "Joachim Beuckelaer",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Joachim_Beuckelaer_-_The_Four_Elements-_Earth_-_Google_Art_Project.jpg",
+  "width": 3000,
+  "height": 2184
+ },
+ "new-palace": {
+  "file": "File:Buckingham Palace, West Facade - geograph.org.uk - 3271199.jpg",
+  "artist": "Richard Cooke",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_West_Facade_-_geograph.org.uk_-_3271199.jpg",
+  "width": 3968,
+  "height": 2232
  }
 }
