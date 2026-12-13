@@ -535,5 +535,37 @@
   "artist": "Mohammed Qays",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Baghdad_from_the_Medical_City_building.jpg"
+ },
+ "new-cairo-univ": {
+  "file": "File:Cairo University after sunset.JPG",
+  "artist": "Faris knight",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cairo_University_after_sunset.JPG",
+  "width": 4247,
+  "height": 2371
+ },
+ "new-havana": {
+  "file": "File:1 Malecon Havana.jpg",
+  "artist": "PLBechly",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1_Malecon_Havana.jpg",
+  "width": 2533,
+  "height": 1893
+ },
+ "new-patriot": {
+  "file": "File:JASDF MIM-104 PAC-3 Launcher.JPG",
+  "artist": "Hunini",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JASDF_MIM-104_PAC-3_Launcher.JPG",
+  "width": 4240,
+  "height": 2400
+ },
+ "new-nile": {
+  "file": "File:Nile Corniche.jpg",
+  "artist": "Phevos87",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nile_Corniche.jpg",
+  "width": 1024,
+  "height": 768
  }
 }
