@@ -459,8 +459,8 @@ def prices_strip():
         cards.append(
             '<div class="pcard pcard--fx">'
             '<span class="pcard__name">الدولار في البنوك</span>'
-            '<span class="pcard__row"><span class="pcard__k">شراء</span><span class="pcard__v">%s – %s</span></span>'
-            '<span class="pcard__row"><span class="pcard__k">بيع</span><span class="pcard__v">%s – %s</span></span>'
+            '<span class="pcard__row"><span class="pcard__k">شراء</span><span class="pcard__v">من %s إلى %s</span></span>'
+            '<span class="pcard__row"><span class="pcard__k">بيع</span><span class="pcard__v">من %s إلى %s</span></span>'
             '<span class="pcard__unit">الأكثر شيوعًا %s / %s · %s</span>'
             '</div>' % (_rate(bu.get("buy_min")), _rate(bu.get("buy_max")),
                          _rate(bu.get("sell_min")), _rate(bu.get("sell_max")),
