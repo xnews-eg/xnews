@@ -567,5 +567,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Nile_Corniche.jpg",
   "width": 1024,
   "height": 768
+ },
+ "new-taba": {
+  "file": "File:Taba border crossing - Egyptian side.jpg",
+  "artist": "smr shalaby",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Taba_border_crossing_-_Egyptian_side.jpg",
+  "width": 2592,
+  "height": 1944
+ },
+ "new-gamepad": {
+  "file": "File:Playstation DualSense Controller.png",
+  "artist": "Alex Cochrane",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png",
+  "width": 3120,
+  "height": 2760
+ },
+ "new-balloons": {
+  "file": "File:Illuminated hot air balloon.jpg",
+  "artist": "LeavXC",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Illuminated_hot_air_balloon.jpg",
+  "width": 2592,
+  "height": 3888
  }
 }
