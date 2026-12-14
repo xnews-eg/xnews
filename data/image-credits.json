@@ -639,5 +639,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_West_Facade_-_geograph.org.uk_-_3271199.jpg",
   "width": 3968,
   "height": 2232
+ },
+ "new-kuwait": {
+  "file": "File:Kuwait City Skyline at Night 3.jpg",
+  "artist": "Zairon",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_at_Night_3.jpg",
+  "width": 4334,
+  "height": 3121
+ },
+ "new-quake": {
+  "file": "File:2022 Luding earthquake rescue workers.jpg",
+  "artist": "中国新闻社 (China News Service)",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2022_Luding_earthquake_rescue_workers.jpg",
+  "width": 1920,
+  "height": 941
+ },
+ "new-kane": {
+  "file": "File:Harry Kane (24685589756) (cropped).jpg",
+  "artist": "enviro warrior from england",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harry_Kane_(24685589756)_(cropped).jpg",
+  "width": 1403,
+  "height": 1462
  }
 }
