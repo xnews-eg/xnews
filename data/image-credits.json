@@ -747,5 +747,29 @@
   "artist": "B1408",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Maale_Adumim_02_04-05-17_14-01.jpg"
+ },
+ "undof": {
+  "file": "File:UNDOF - camp Ziouani.jpg",
+  "artist": "Hardscarf",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:UNDOF_-_camp_Ziouani.jpg"
+ },
+ "ronaldo": {
+  "file": "File:Cristiano Ronaldo Al-Nassr 2023.jpg",
+  "artist": "Mohammad Hossein Movahedi Nejad",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Al-Nassr_2023.jpg"
+ },
+ "ebola": {
+  "file": "File:Ebola Treatment Unit.jpg",
+  "artist": "CDC Global",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ebola_Treatment_Unit.jpg"
+ },
+ "hira-cave": {
+  "file": "File:Jabal al-Nour And cave Hira.jpg",
+  "artist": "Sadath i",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jabal_al-Nour_And_cave_Hira.jpg"
  }
 }
