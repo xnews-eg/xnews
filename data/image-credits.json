@@ -711,5 +711,41 @@
   "artist": "Thomas Wolf, www.foto-tw.de",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg"
+ },
+ "basra-terminal": {
+  "file": "File:Al Basrah Oil Terminal (ABOT).jpg",
+  "artist": "USACE Photo by Lisa Coghlan, upload by user:wikifreund, germany",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Al_Basrah_Oil_Terminal_(ABOT).jpg"
+ },
+ "golan": {
+  "file": "File:The view of the Galilee Panhandle from Naftali Mountains to the Hula Valley, the Golan Heights and the Hermon Range.jpg",
+  "artist": "בר",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_view_of_the_Galilee_Panhandle_from_Naftali_Mountains_to_the_Hula_Valley,_the_Golan_Heights_and_the_Hermon_Range.jpg"
+ },
+ "classroom": {
+  "file": "File:Primary School Classroom-Egypt-2021.jpg",
+  "artist": "Tarek Shawki Facebook Page",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Primary_School_Classroom-Egypt-2021.jpg"
+ },
+ "yamal": {
+  "file": "File:Lamine Yamal in 2025.jpg",
+  "artist": "Biso",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg"
+ },
+ "hippo": {
+  "file": "File:Hipopótamo (Hippopotamus amphibius), reserva natural Masái Mara, Kenia, 2024-05-20, DD 73.jpg",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hipopótamo_(Hippopotamus_amphibius),_reserva_natural_Masái_Mara,_Kenia,_2024-05-20,_DD_73.jpg"
+ },
+ "settlement": {
+  "file": "File:Maale Adumim 02 04-05-17 14-01.jpg",
+  "artist": "B1408",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maale_Adumim_02_04-05-17_14-01.jpg"
  }
 }
