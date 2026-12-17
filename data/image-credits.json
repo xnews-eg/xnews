@@ -771,5 +771,35 @@
   "artist": "Sadath i",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Jabal_al-Nour_And_cave_Hira.jpg"
+ },
+ "zelensky": {
+  "file": "File:Volodymyr Zelensky Official portrait.jpg",
+  "artist": "http://www.president.gov.ua/",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_Official_portrait.jpg"
+ },
+ "poultry": {
+  "file": "File:Broiler Chickens 001.jpg",
+  "artist": "Icem4k",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Broiler_Chickens_001.jpg"
+ },
+ "bethlehem": {
+  "file": "File:The Christmas tree in Bethlehem.jpg",
+  "artist": "Nagham jamjoom",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Christmas_tree_in_Bethlehem.jpg"
+ },
+ "dollars": {
+  "file": "File:5 United States dollar banknotes (83434).jpg",
+  "artist": "Hamster28",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:5_United_States_dollar_banknotes_(83434).jpg"
+ },
+ "trading-room": {
+  "file": "File:Global Asset Trading Room.jpg",
+  "artist": "ManoBV16",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Global_Asset_Trading_Room.jpg"
  }
 }
