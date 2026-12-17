@@ -801,5 +801,23 @@
   "artist": "ManoBV16",
   "license": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Global_Asset_Trading_Room.jpg"
+ },
+ "taiz": {
+  "file": "File:Taiz (15182373707).jpg",
+  "artist": "المصور أنس الحاج",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707).jpg"
+ },
+ "wheat": {
+  "file": "File:Wheat harvest in Egypt.jpg",
+  "artist": "Doaa Adel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wheat_harvest_in_Egypt.jpg"
+ },
+ "tiktok": {
+  "file": "File:TikTok app.jpg",
+  "artist": "Solen Feyissa",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg"
  }
 }
