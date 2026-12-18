@@ -849,5 +849,23 @@
   "artist": "CAPTAIN RAJU",
   "license": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:City_of_Pristina,Kosovo_in_2025.01.jpg"
+ },
+ "madrid-gran-via": {
+  "file": "File:Gran Via Madrid December 2023 03.jpg",
+  "artist": "Javier Perez Montes",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gran_Via_Madrid_December_2023_03.jpg"
+ },
+ "bondi": {
+  "file": "File:Sydney (AU), Bondi Beach -- 2019 -- 2349.jpg",
+  "artist": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Bondi_Beach_--_2019_--_2349.jpg"
+ },
+ "doha": {
+  "file": "File:Doha skyline in the morning (12544910974).jpg",
+  "artist": "Francisco Anzola",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Doha_skyline_in_the_morning_(12544910974).jpg"
  }
 }
