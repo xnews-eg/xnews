@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-18T13:05:00+02:00",
- "note": "فيديوهات من قنوات المصدر، بنعرضها كلينك مع اسم القناة. مفيش تحميل ولا إعادة رفع لأي فيديو مش بتاعنا.",
- "items": [
-  {
-   "title": "قسمًا: حكاية النشيد الوطني القطري",
-   "source": "إذاعة قطر",
-   "url": "https://www.youtube.com/watch?v=xWO0_qG-upQ",
-   "thumb": "https://i.ytimg.com/vi/xWO0_qG-upQ/hqdefault.jpg"
-  },
-  {
-   "title": "مجلس النواب الأميركي يصوّت لتجاوز الفيتو بشأن ملفات إبستين",
-   "source": "NBC News",
-   "url": "https://www.youtube.com/watch?v=sxxZSKBwL80",
-   "thumb": "https://i.ytimg.com/vi/sxxZSKBwL80/hqdefault.jpg"
-  },
-  {
-   "title": "إيران تقر عطلة استثنائية لمؤسساتها ومدارسها.. ما السبب؟",
-   "source": "الجزيرة",
-   "url": "https://www.youtube.com/watch?v=_ztCUzGPvIE",
-   "thumb": "https://i.ytimg.com/vi/_ztCUzGPvIE/hqdefault.jpg"
-  },
-  {
-   "title": "لماذا تخشى أميركا من «صاروخ سارمات» الروسي؟",
-   "source": "المشهد",
-   "url": "https://www.youtube.com/watch?v=C7JcBe4EdOU",
-   "thumb": "https://i.ytimg.com/vi/C7JcBe4EdOU/hqdefault.jpg"
-  },
-  {
-   "title": "ترمب يستبعد عملًا عسكريًا وشيكًا ضد كوبا.. وتقارير عن عروض أمريكية لنفي قادتها",
-   "source": "العربية",
-   "url": "https://www.youtube.com/watch?v=LqHnlGMe_lM",
-   "thumb": "https://i.ytimg.com/vi/LqHnlGMe_lM/hqdefault.jpg"
-  }
- ]
+  "updated": "2026-12-18T17:05:00+02:00",
+  "note": "فيديوهات من قنوات المصدر، بنعرضها كلينك مع اسم القناة. مفيش تحميل ولا إعادة رفع لأي فيديو مش بتاعنا.",
+  "items": [
+    {
+      "title": "إسرائيل تقتل جنودًا أمميين في سوريا",
+      "source": "الجزيرة",
+      "url": "https://www.youtube.com/watch?v=VJ-5QY8v-_s",
+      "thumb": "https://i.ytimg.com/vi/VJ-5QY8v-_s/hqdefault.jpg"
+    },
+    {
+      "title": "وزراء خارجية 8 دول يجتمعون في برلين لبحث أمن الملاحة البحرية",
+      "source": "الجزيرة",
+      "url": "https://www.youtube.com/watch?v=noju60Y0bR8",
+      "thumb": "https://i.ytimg.com/vi/noju60Y0bR8/hqdefault.jpg"
+    },
+    {
+      "title": "روسيا: مقتل وإصابة 11 شخصًا في استهداف أوكراني لحافلة مدنية",
+      "source": "الجزيرة",
+      "url": "https://www.youtube.com/watch?v=3HRV2Bt44S8",
+      "thumb": "https://i.ytimg.com/vi/3HRV2Bt44S8/hqdefault.jpg"
+    },
+    {
+      "title": "مجلس النواب الأميركي يصوّت لتجاوز فيتو ترامب بشأن ملفات إبستين",
+      "source": "NBC News",
+      "url": "https://www.youtube.com/watch?v=sxxZSKBwL80",
+      "thumb": "https://i.ytimg.com/vi/sxxZSKBwL80/hqdefault.jpg"
+    },
+    {
+      "title": "لماذا تخشى أميركا من «صاروخ سارمات» الروسي؟",
+      "source": "المشهد",
+      "url": "https://www.youtube.com/watch?v=C7JcBe4EdOU",
+      "thumb": "https://i.ytimg.com/vi/C7JcBe4EdOU/hqdefault.jpg"
+    }
+  ]
 }
