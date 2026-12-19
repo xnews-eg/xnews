@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-19T09:30:00+02:00",
+  "updated": "2026-12-19T13:40:00+02:00",
   "note": "فيديوهات من قنوات المصدر، بنعرضها كلينك مع اسم القناة. مفيش تحميل ولا إعادة رفع لأي فيديو مش بتاعنا.",
   "items": [
     {
-      "title": "إسرائيل تقتل جنودًا أمميين في سوريا",
+      "title": "مسيرات تحلق في سماء القنيطرة بالتزامن مع توغل للقوات الإسرائيلية",
       "source": "الجزيرة",
-      "url": "https://www.youtube.com/watch?v=6CWcoNw3WAE",
-      "thumb": "https://i.ytimg.com/vi/6CWcoNw3WAE/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=7wm6GMDN9is",
+      "thumb": "https://i.ytimg.com/vi/7wm6GMDN9is/hqdefault.jpg"
     },
     {
-      "title": "طريق عدن وحصار تعز.. أبعاد تصعيد الحوثيين",
+      "title": "معارك عنيفة بين القوات الحكومية والحوثيين في مأرب والجوف",
       "source": "الجزيرة",
-      "url": "https://www.youtube.com/watch?v=ZMJFHXHvNJE",
-      "thumb": "https://i.ytimg.com/vi/ZMJFHXHvNJE/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=FJt9CukLsMs",
+      "thumb": "https://i.ytimg.com/vi/FJt9CukLsMs/hqdefault.jpg"
     },
     {
-      "title": "مستشفى شهداء الأقصى: تدهور خطير بالمنظومة الصحية في غزة",
+      "title": "نائبة ديمقراطية أمريكية تتقدم بمشروع قانون يقيد إدارة الهجرة والجمارك",
       "source": "الجزيرة",
-      "url": "https://www.youtube.com/watch?v=7-qwU0Lx-DQ",
-      "thumb": "https://i.ytimg.com/vi/7-qwU0Lx-DQ/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=kv3oMQT3oqo",
+      "thumb": "https://i.ytimg.com/vi/kv3oMQT3oqo/hqdefault.jpg"
     },
     {
-      "title": "إيران تنشر لقطات للحرس الثوري وهو يلقي ألغامًا في مضيق هرمز",
+      "title": "محلات تجارية في باريس تغلق أبوابها قبيل احتجاجات مرتقبة ضد غلاء المعيشة",
       "source": "الجزيرة",
-      "url": "https://www.youtube.com/watch?v=1moEMN_CHKw",
-      "thumb": "https://i.ytimg.com/vi/1moEMN_CHKw/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=vlYn5MvopFY",
+      "thumb": "https://i.ytimg.com/vi/vlYn5MvopFY/hqdefault.jpg"
     },
     {
-      "title": "مجلس النواب الأميركي يصوّت لتجاوز فيتو ترامب بشأن ملفات إبستين",
-      "source": "NBC News",
-      "url": "https://www.youtube.com/watch?v=sxxZSKBwL80",
-      "thumb": "https://i.ytimg.com/vi/sxxZSKBwL80/hqdefault.jpg"
+      "title": "لماذا تخشى أميركا من «صاروخ سارمات» الروسي؟",
+      "source": "المشهد",
+      "url": "https://www.youtube.com/watch?v=C7JcBe4EdOU",
+      "thumb": "https://i.ytimg.com/vi/C7JcBe4EdOU/hqdefault.jpg"
     }
   ]
 }
