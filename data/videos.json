@@ -1,36 +1,30 @@
 {
-  "updated": "2026-12-19T17:40:00+02:00",
+  "updated": "2026-12-19T21:40:00+02:00",
   "note": "فيديوهات من قنوات المصدر، بنعرضها كلينك مع اسم القناة. مفيش تحميل ولا إعادة رفع لأي فيديو مش بتاعنا.",
   "items": [
     {
-      "title": "الشرطة الفرنسية تفرق متظاهرين في نانت",
+      "title": "قرار إنهاء اليونيفيل يشعل الخلاف حول مستقبل الجنوب اللبناني - سياق الحدث",
       "source": "الجزيرة",
-      "url": "https://www.youtube.com/watch?v=KJA9T-muGUE",
-      "thumb": "https://i.ytimg.com/vi/KJA9T-muGUE/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=f6WwL7_k1TM",
+      "thumb": "https://i.ytimg.com/vi/f6WwL7_k1TM/hqdefault.jpg"
     },
     {
-      "title": "لن تصدّق كم يبلغ صوت هذا القط الأصم - شبكات",
+      "title": "نقاش الساعة | آيزنكوت يتمسك بالسياسات الأمنية والاستيطانية في الضفة الغربية",
       "source": "الجزيرة",
-      "url": "https://www.youtube.com/watch?v=X2EyCOprTv4",
-      "thumb": "https://i.ytimg.com/vi/X2EyCOprTv4/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=dAtdBcjEu2A",
+      "thumb": "https://i.ytimg.com/vi/dAtdBcjEu2A/hqdefault.jpg"
     },
     {
-      "title": "الشيباني يحمل إسرائيل مسؤولية مقتل جنود الأندوف في سوريا",
+      "title": "التحالف: استهدفنا مصادر حيوية للمليشيا الحوثية الإرهابية بميناء رأس عيسى",
       "source": "الجزيرة",
-      "url": "https://www.youtube.com/watch?v=ubB8Y1Z2YgE",
-      "thumb": "https://i.ytimg.com/vi/ubB8Y1Z2YgE/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=wMl3zMJC3Jw",
+      "thumb": "https://i.ytimg.com/vi/wMl3zMJC3Jw/hqdefault.jpg"
     },
     {
-      "title": "الشيباني: لن نكف عن المطالبة بالعدالة للجنود الأمميين النيباليين",
+      "title": "الذهب يسجل خسارة أسبوعية ثانية.. هل يرتد إلى 4200 دولار في 2027؟",
       "source": "الجزيرة",
-      "url": "https://www.youtube.com/watch?v=-DUJj8EmqYQ",
-      "thumb": "https://i.ytimg.com/vi/-DUJj8EmqYQ/hqdefault.jpg"
-    },
-    {
-      "title": "لماذا تخشى أميركا من «صاروخ سارمات» الروسي؟",
-      "source": "المشهد",
-      "url": "https://www.youtube.com/watch?v=C7JcBe4EdOU",
-      "thumb": "https://i.ytimg.com/vi/C7JcBe4EdOU/hqdefault.jpg"
+      "url": "https://www.youtube.com/watch?v=KQoI8xKMD-k",
+      "thumb": "https://i.ytimg.com/vi/KQoI8xKMD-k/hqdefault.jpg"
     }
   ]
 }
