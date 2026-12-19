@@ -1,871 +1,877 @@
 {
- "cairo": {
-  "file": "File:View of Cairo from Azhar Park.jpg",
-  "artist": "Synaps commons",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:View_of_Cairo_from_Azhar_Park.jpg",
-  "width": 3968,
-  "height": 2232
- },
- "metro": {
-  "file": "File:Cairo Metro Line 2 Maadi Jan-2006.jpg",
-  "artist": "Błażej Pindor",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cairo_Metro_Line_2_Maadi_Jan-2006.jpg"
- },
- "parliament": {
-  "file": "File:The Egyptian Parliament building.jpg",
-  "artist": "Abdelrhman 1990",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Egyptian_Parliament_building.jpg",
-  "width": 3189,
-  "height": 1793
- },
- "climate": {
-  "file": "File:President Biden speaks at the 2022 United Nations Climate Change Conference.jpg",
-  "artist": "White House",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:President_Biden_speaks_at_the_2022_United_Nations_Climate_Change_Conference.jpg"
- },
- "stadium": {
-  "file": "File:Cairo stadium Egypt vs Senegal.jpg",
-  "artist": "Crosskimo",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cairo_stadium_Egypt_vs_Senegal.jpg",
-  "width": 3616,
-  "height": 1536
- },
- "stadium2": {
-  "file": "File:Cairo Stadium Afcon u23 2019.jpg",
-  "artist": "Crosskimo",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cairo_Stadium_Afcon_u23_2019.jpg",
-  "width": 4032,
-  "height": 3024
- },
- "gold": {
-  "file": "File:Gold bullion bars.jpg",
-  "artist": "Stevebidmead",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg",
-  "width": 5120,
-  "height": 3840
- },
- "bank": {
-  "file": "File:Main Bank of Egypt.jpg",
-  "artist": "Ahmed Yousry Mahfouz",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Main_Bank_of_Egypt.jpg",
-  "width": 7360,
-  "height": 4912
- },
- "nile": {
-  "file": "File:A boat on the river Nile in Cairo Egypt.jpg",
-  "artist": "Jim Joel",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_boat_on_the_river_Nile_in_Cairo_Egypt.jpg",
-  "width": 4032,
-  "height": 3024
- },
- "phone": {
-  "file": "File:Smartphone in Hand (Unsplash).jpg",
-  "artist": "NeONBRAND neonbrand",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
-  "width": 2462,
-  "height": 1641
- },
- "cat": {
-  "file": "File:Cat on a wall in Ghana.jpg",
-  "artist": "Fquasie",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cat_on_a_wall_in_Ghana.jpg",
-  "width": 5184,
-  "height": 3456
- },
- "office": {
-  "file": "File:LA2 Facit chair drawer.jpg",
-  "artist": "LA2",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:LA2_Facit_chair_drawer.jpg",
-  "width": 2620,
-  "height": 2052
- },
- "ducks": {
-  "file": "File:Street ducks.jpg",
-  "artist": "Muzammil",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Street_ducks.jpg",
-  "width": 2226,
-  "height": 2226
- },
- "pyramids": {
-  "file": "File:Pyramids panorama at night - panoramio (1).jpg",
-  "artist": "David Broad",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Pyramids_panorama_at_night_-_panoramio_(1).jpg",
-  "width": 3654,
-  "height": 1212
- },
- "koshary": {
-  "file": "File:Egyptian food Koshary.jpg",
-  "artist": "Dina Said",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg",
-  "width": 3031,
-  "height": 2101
- },
- "rain": {
-  "file": "Pexels #7637632",
-  "artist": "Pexels contributor",
-  "license": "Pexels License",
-  "page": "https://www.pexels.com/photo/person-with-umbrella-walking-on-street-near-road-in-rainy-day-7637632/"
- },
- "stock": {
-  "file": "File:Market centre in Tokyo stock exchange.jpg",
-  "artist": "ehnmark",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg",
-  "width": 1000,
-  "height": 750
- },
- "football": {
-  "file": "File:221000 - Football David Barber action - 3b - Sydney 2000 match photo.jpg",
-  "artist": "Sport the library",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:221000_-_Football_David_Barber_action_-_3b_-_Sydney_2000_match_photo.jpg",
-  "width": 2362,
-  "height": 1566
- },
- "nile-corniche": {
-  "file": "File:Cairo street scenes, Dec 2008.jpg",
-  "artist": "Ed Yourdon",
-  "license": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cairo_street_scenes,_Dec_2008.jpg",
-  "width": 3763,
-  "height": 2497
- },
- "cbe": {
-  "file": "File:Main Bank of Egypt.jpg",
-  "artist": "Ahmed Yousry Mahfouz",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Main_Bank_of_Egypt.jpg"
- },
- "hegseth": {
-  "file": "File:Pete Hegseth 2025 (cropped).jpg",
-  "artist": "U.S. Secretary of Defense",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_2025_(cropped).jpg"
- },
- "riyadh-skyline": {
-  "file": "File:Riyadh North Skyline .jpg",
-  "artist": "B.alotaby",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Riyadh_North_Skyline_.jpg"
- },
- "sisi": {
-  "file": "File:Abdel Fattah el-Sisi September 2017.jpg",
-  "artist": "Official Internet Resources of the President of Russia (Cropped)",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Abdel_Fattah_el-Sisi_September_2017.jpg"
- },
- "new-capital": {
-  "file": "File:Central business district, New Administrative Capital.jpg",
-  "artist": "Abdelrhman 1990",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Central_business_district,_New_Administrative_Capital.jpg"
- },
- "madbouly": {
-  "file": "File:Mostafa Madbouly (cropped).jpg",
-  "artist": "Office of the Prime Minister of Egypt",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Mostafa_Madbouly_(cropped).jpg"
- },
- "hormuz": {
-  "file": "File:STS004-37-716 - Strait of Hormuz.jpg",
-  "artist": "NASA",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:STS004-37-716_-_Strait_of_Hormuz.jpg"
- },
- "eisenkot": {
-  "file": "File:Gadi Eisenkot (R H 3639).jpg",
-  "artist": "Ronen Horesh",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg"
- },
- "woolworths": {
-  "file": "File:Entrance to the Woolworths supermarket at Erindale August 2025.jpg",
-  "artist": "Nick-D",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Woolworths_supermarket_at_Erindale_August_2025.jpg"
- },
- "imf": {
-  "file": "File:11 International Monetary Fund IMF in Washington DC USA - Creative Commons CC-BY.jpg",
-  "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:11_International_Monetary_Fund_IMF_in_Washington_DC_USA_-_Creative_Commons_CC-BY.jpg"
- },
- "borg-el-arab": {
-  "file": "File:Borg El Arab Stadium, 2017.jpg",
-  "artist": "Ben5218",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Borg_El_Arab_Stadium,_2017.jpg"
- },
- "jordan": {
-  "file": "File:Michael Jordan.jpg",
-  "artist": "Joshua Massel. Cropped by en:User:Quadzilla99",
-  "license": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Michael_Jordan.jpg"
- },
- "golden-globe": {
-  "file": "File:Golden Globe.jpg",
-  "artist": "Mavelus",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Golden_Globe.jpg"
- },
- "lab-mouse": {
-  "file": "File:Lab mouse mg 3244.jpg",
-  "artist": "Rama",
-  "license": "CC BY-SA 2.0 fr",
-  "page": "https://commons.wikimedia.org/wiki/File:Lab_mouse_mg_3244.jpg"
- },
- "mj": {
-  "file": "File:Michael Jackson, 1988 (3662754878).jpg",
-  "artist": "Alan Light",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Michael_Jackson,_1988_(3662754878).jpg"
- },
- "delivery-courier": {
-  "file": "File:Bolt Food courier with delivery bag.jpg",
-  "artist": "Alexander Corkhill",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bolt_Food_courier_with_delivery_bag.jpg"
- },
- "siegmund": {
-  "file": "File:(2026) AfD Ulrich Siegmund 160024148.jpg",
-  "artist": "Roy Zuo",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:(2026)_AfD_Ulrich_Siegmund_160024148.jpg"
- },
- "state-dept": {
-  "file": "File:Exterior of the United States Department of State Harry S. Truman Building, Washington, D.C., spring 2024 - 12.jpg",
-  "artist": "U.S. Department of State",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_12.jpg"
- },
- "fuel-pump": {
-  "file": "File:Yellow Gas Pump - E86 and 86 Eco Unleaded (54558253711).jpg",
-  "artist": "Tony Webster",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Yellow_Gas_Pump_-_E86_and_86_Eco_Unleaded_(54558253711).jpg"
- },
- "chiwan-port": {
-  "file": "File:Chiwan Container Terminal 2006.jpg",
-  "artist": "Niels Johannes",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Chiwan_Container_Terminal_2006.jpg"
- },
- "roman-carina": {
-  "file": "NASA — Carina Nebula Complex (Roman first images)",
-  "artist": "NASA, STScI, Caltech/IPAC",
-  "license": "Public domain",
-  "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
- },
- "landtag": {
-  "file": "File:Magdeburg, Landtag von Sachsen-Anhalt,Magdeburg, Domplatz.jpg",
-  "artist": "Peter H. Feist",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Landtag_von_Sachsen-Anhalt,Magdeburg,_Domplatz.jpg"
- },
- "nato-rutte.jpg": "Wikimedia Commons — CC0 — Rijksoverheid.nl",
- "gaza-tents.jpg": "Wikimedia Commons — CC BY 4.0 — Foreign, Commonwealth & Development Office",
- "cairo-rain.jpg": "Wikimedia Commons — CC BY 2.0 — Andrew A. Shenouda",
- "egp-pound.jpg": "Wikimedia Commons — Public domain — Egyptian Central Bank",
- "egy-stadium.jpg": "Wikimedia Commons — Public domain — Crosskimo",
- "karnak-temple.jpg": "Wikimedia Commons — CC BY 4.0 — Vyacheslav Argenberg",
- "strait-hormuz.jpg": "Wikimedia Commons — Public domain — U.S. Air Force",
- "beirut-protests": {
-  "file": "File:Grand serail solidere 4.jpg",
-  "artist": "Elie plus",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Grand_serail_solidere_4.jpg",
-  "width": 1280,
-  "height": 853
- },
- "airport-board": {
-  "file": "File:Departure Board at Christchurch airport.jpg",
-  "artist": "Archives New Zealand",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Departure_Board_at_Christchurch_airport.jpg",
-  "width": 1024,
-  "height": 768
- },
- "tehran-skyline": {
-  "file": "File:North of Tehran Skyline view.jpg",
-  "artist": "Ninara",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
-  "width": 1280,
-  "height": 853
- },
- "saqqara-djoser": {
-  "file": "File:Pyramid of Djoser 2010.jpg",
-  "artist": "Wknight94",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg",
-  "width": 1280,
-  "height": 960
- },
- "taxi": {
-  "file": "File:Egyptian taxi (2700309831).jpg",
-  "artist": "Simona Scolari",
-  "license": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Egyptian_taxi_(2700309831).jpg",
-  "width": 2048,
-  "height": 1536
- },
- "refinery": {
-  "file": "File:Altona Oil Refinery Victoria.jpg",
-  "artist": "Sgroey",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Altona_Oil_Refinery_Victoria.jpg",
-  "width": 2223,
-  "height": 951
- },
- "clinic": {
-  "file": "File:A One Medical clinic in Bethesda, Maryland 01.jpg",
-  "artist": "Harrison Keely",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_One_Medical_clinic_in_Bethesda,_Maryland_01.jpg",
-  "width": 4032,
-  "height": 3024
- },
- "putin": {
-  "file": "File:Meeting of Vladimir Putin and Emomali Rahmon in Bishkek, November 2025 (A).jpg",
-  "artist": "Official website of the President of Russia",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Meeting_of_Vladimir_Putin_and_Emomali_Rahmon_in_Bishkek,_November_2025_(A).jpg",
-  "width": 1880,
-  "height": 1160
- },
- "macron": {
-  "file": "File:Emmanuel Macron prononçant un discours à l'occasion des 10 ans des Jeunes avec Macron, au Cirque d'Hiver Bouglione à Paris.jpg",
-  "artist": "Page4Pol",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_pronon%C3%A7ant_un_discours_%C3%A0_l%27occasion_des_10_ans_des_Jeunes_avec_Macron,_au_Cirque_d%27Hiver_Bouglione_%C3%A0_Paris.jpg",
-  "width": 7008,
-  "height": 3947
- },
- "referee": {
-  "file": "File:20121209 PSG-Juvisy - assistant referee 03.jpg",
-  "artist": "Pierre-Yves Beaudouin",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:20121209_PSG-Juvisy_-_assistant_referee_03.jpg",
-  "width": 4610,
-  "height": 2342
- },
- "damascus": {
-  "file": "File:Damascus, Syria, Panorama at sunset.jpg",
-  "artist": "Vyacheslav Argenberg",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panorama_at_sunset.jpg",
-  "width": 4000,
-  "height": 2248
- },
- "eritrea": {
-  "file": "File:Asmara Montage.jpg",
-  "artist": "Jeff531",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Asmara_Montage.jpg",
-  "width": 1267,
-  "height": 2007
- },
- "campnou": {
-  "file": "File:2014. Camp Nou. Més que un club. Barcelona B40.jpg",
-  "artist": "Luis Miguel Bugallo Sánchez (Lmbuga)",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg",
-  "width": 5240,
-  "height": 2732
- },
- "sudan": {
-  "file": "File:60th Road -Khartoum -Sudan-1.JPG",
-  "artist": "ASIM",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:60th_Road_-Khartoum_-Sudan-1.JPG",
-  "width": 3840,
-  "height": 2160
- },
- "syria-army": {
-  "file": "File:Damascus, Syria, Panorama at sunset.jpg",
-  "artist": "Vyacheslav Argenberg",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panorama_at_sunset.jpg",
-  "width": 4000,
-  "height": 2248
- },
- "egypt-court": {
-  "file": "File:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
-  "artist": "Joe Gratz",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
-  "width": 2160,
-  "height": 1440
- },
- "pentagon": {
-  "file": "File:AERIAL VIEW OF THE PENTAGON AND ONE OF ITS PARKING FIELDS - NARA - 547244.jpg",
-  "artist": "John Neubauer (NARA)",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_THE_PENTAGON_AND_ONE_OF_ITS_PARKING_FIELDS_-_NARA_-_547244.jpg"
- },
- "prague": {
-  "file": "File:Panorama-prague-castle-2014.jpg",
-  "artist": "Jan Rybář/www.fotoguru.cz",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Panorama-prague-castle-2014.jpg",
-  "width": 20633,
-  "height": 4997
- },
- "jgsdf-missile": {
-  "file": "File:13 12 032 R 自衛隊記念日 観閲式(Parade of Self-Defense Force) 76.jpg",
-  "artist": "Rikujojieitai Boueisho",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:13_12_032_R_%E8%87%AA%E8%A1%9B%E9%9A%8A%E8%A8%98%E5%BF%B5%E6%97%A5_%E8%A6%B3%E9%96%B2%E5%BC%8F(Parade_of_Self-Defense_Force)_76.jpg",
-  "width": 2048,
-  "height": 1360
- },
- "trump": {
-  "file": "File:2025 Official portraits Trump-Vance.png",
-  "artist": "U.S. Government",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:2025_Official_portraits_Trump-Vance.png",
-  "width": 1883,
-  "height": 864
- },
- "train": {
-  "file": "File:Cairo Rail station outside view.JPG",
-  "artist": "Johnny 201",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cairo_Rail_station_outside_view.JPG",
-  "width": 4608,
-  "height": 3456
- },
- "sahure": {
-  "file": "File:Detail, Procession of deities at the mortuary temple of Pharaoh Sahure. From the Pyramid Complex of Sahure, Abusir. Neues Museum.jpg",
-  "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Detail,_Procession_of_deities_at_the_mortuary_temple_of_Pharaoh_Sahure._From_the_Pyramid_Complex_of_Sahure,_Abusir._Neues_Museum.jpg",
-  "width": 6016,
-  "height": 4016
- },
- "salah": {
-  "file": "File:FC Salzburg gegen Liverpool FC (UEFA Champions League 10.Dezember 2019) 08.jpg",
-  "artist": "",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Liverpool_FC_(UEFA_Champions_League_10.Dezember_2019)_08.jpg",
-  "width": 1115,
-  "height": 805
- },
- "milwaukee": {
-  "file": "File:2022 Wisconsin State Fair 21 (view of downtown Milwaukee from Wonderfair Wheel).jpg",
-  "artist": "Michael Barera",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:2022_Wisconsin_State_Fair_21_(view_of_downtown_Milwaukee_from_Wonderfair_Wheel).jpg",
-  "width": 6000,
-  "height": 4000
- },
- "belgrade": {
-  "file": "File:Airport City, Belgrade 26.jpg",
-  "artist": "Lessormore",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Airport_City,_Belgrade_26.jpg",
-  "width": 3008,
-  "height": 5344
- },
- "azhar": {
-  "file": "File:Al-Azhar Mosque (Cairo).jpg",
-  "artist": "Виктор Пинчук",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Al-Azhar_Mosque_(Cairo).jpg",
-  "width": 982,
-  "height": 1308
- },
- "zaporizhzhia": {
-  "file": "File:Dnipro in Zaporizhzhia - 7777777kz.jpg",
-  "artist": "7777777kz",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Dnipro_in_Zaporizhzhia_-_7777777kz.jpg",
-  "width": 2048,
-  "height": 1536
- },
- "kickboxing": {
-  "file": "File:MenFight.jpg",
-  "artist": "12019",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:MenFight.jpg",
-  "width": 2100,
-  "height": 1566
- },
- "luxor-hatshepsut": {
-  "file": "File:Temple of Hatshepsut, Luxor, Egypt.jpg",
-  "artist": "Vyacheslav Argenberg",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut,_Luxor,_Egypt.jpg"
- },
- "london-grocery": {
-  "file": "File:Supermarket pavement display Philip Lane Tottenham London England.jpg",
-  "artist": "Acabashi",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Supermarket_pavement_display_Philip_Lane_Tottenham_London_England.jpg"
- },
- "lake-manly": {
-  "file": "File:Lake Manly from Badwater, Death Valley, Dec 2023 (1).jpg",
-  "artist": "Nomdeploom",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Lake_Manly_from_Badwater,_Death_Valley,_Dec_2023_(1).jpg"
- },
- "brussels": {
-  "file": "File:Grand-Place, Brussels - panorama, June 2018.jpg",
-  "artist": "Celuici",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Grand-Place,_Brussels_-_panorama,_June_2018.jpg"
- },
- "baghdad": {
-  "file": "File:A view of Baghdad from the Medical City building.jpg",
-  "artist": "Mohammed Qays",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Baghdad_from_the_Medical_City_building.jpg"
- },
- "new-cairo-univ": {
-  "file": "File:Cairo University after sunset.JPG",
-  "artist": "Faris knight",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cairo_University_after_sunset.JPG",
-  "width": 4247,
-  "height": 2371
- },
- "new-havana": {
-  "file": "File:1 Malecon Havana.jpg",
-  "artist": "PLBechly",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:1_Malecon_Havana.jpg",
-  "width": 2533,
-  "height": 1893
- },
- "new-patriot": {
-  "file": "File:JASDF MIM-104 PAC-3 Launcher.JPG",
-  "artist": "Hunini",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:JASDF_MIM-104_PAC-3_Launcher.JPG",
-  "width": 4240,
-  "height": 2400
- },
- "new-nile": {
-  "file": "File:Nile Corniche.jpg",
-  "artist": "Phevos87",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nile_Corniche.jpg",
-  "width": 1024,
-  "height": 768
- },
- "new-taba": {
-  "file": "File:Taba border crossing - Egyptian side.jpg",
-  "artist": "smr shalaby",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Taba_border_crossing_-_Egyptian_side.jpg",
-  "width": 2592,
-  "height": 1944
- },
- "new-gamepad": {
-  "file": "File:Playstation DualSense Controller.png",
-  "artist": "Alex Cochrane",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png",
-  "width": 3120,
-  "height": 2760
- },
- "new-balloons": {
-  "file": "File:Illuminated hot air balloon.jpg",
-  "artist": "LeavXC",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Illuminated_hot_air_balloon.jpg",
-  "width": 2592,
-  "height": 3888
- },
- "new-power": {
-  "file": "File:Transmission Lines at Sunset.jpg",
-  "artist": "Kkiefuik\n\n This photo was taken with Canon EOS 90D",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Transmission_Lines_at_Sunset.jpg",
-  "width": 6960,
-  "height": 4640
- },
- "new-kaaba": {
-  "file": "File:Supplicating Pilgrim at Masjid Al Haram. Mecca, Saudi Arabia.jpg",
-  "artist": "Ali Mansuri",
-  "license": "CC BY-SA 2.5",
-  "page": "https://commons.wikimedia.org/wiki/File:Supplicating_Pilgrim_at_Masjid_Al_Haram._Mecca,_Saudi_Arabia.jpg",
-  "width": 1600,
-  "height": 1200
- },
- "new-zoo": {
-  "file": "File:Giza Zoo by Hatem Moushir 35.JPG",
-  "artist": "Hatem Moushir",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Giza_Zoo_by_Hatem_Moushir_35.JPG",
-  "width": 4288,
-  "height": 3216
- },
- "new-heli": {
-  "file": "File:An Army CH-47 Chinook helicopter during a training exercise (210120-A-II094-096M).jpg",
-  "artist": "Elena Baladelli (according to Exif data)",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:An_Army_CH-47_Chinook_helicopter_during_a_training_exercise_(210120-A-II094-096M).jpg",
-  "width": 4256,
-  "height": 2832
- },
- "new-market": {
-  "file": "File:Joachim Beuckelaer - The Four Elements- Earth - Google Art Project.jpg",
-  "artist": "Joachim Beuckelaer",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Joachim_Beuckelaer_-_The_Four_Elements-_Earth_-_Google_Art_Project.jpg",
-  "width": 3000,
-  "height": 2184
- },
- "new-palace": {
-  "file": "File:Buckingham Palace, West Facade - geograph.org.uk - 3271199.jpg",
-  "artist": "Richard Cooke",
-  "license": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_West_Facade_-_geograph.org.uk_-_3271199.jpg",
-  "width": 3968,
-  "height": 2232
- },
- "new-kuwait": {
-  "file": "File:Kuwait City Skyline at Night 3.jpg",
-  "artist": "Zairon",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_at_Night_3.jpg",
-  "width": 4334,
-  "height": 3121
- },
- "new-quake": {
-  "file": "File:2022 Luding earthquake rescue workers.jpg",
-  "artist": "中国新闻社 (China News Service)",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:2022_Luding_earthquake_rescue_workers.jpg",
-  "width": 1920,
-  "height": 941
- },
- "new-kane": {
-  "file": "File:Harry Kane (24685589756) (cropped).jpg",
-  "artist": "enviro warrior from england",
-  "license": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Harry_Kane_(24685589756)_(cropped).jpg",
-  "width": 1403,
-  "height": 1462
- },
- "new-qassam": {
-  "file": "File:Parade of Palestinian Mujahideen (01).jpg",
-  "artist": "Hadi Mohammad",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Parade_of_Palestinian_Mujahideen_(01).jpg"
- },
- "gaza-deir": {
-  "file": "File:Palestinians carry out a search and rescue operation around the rubble of destroyed building after an Israeli airstrike in Deir el-Balah, Gaza Strip.jpg",
-  "artist": "Ashraf Amra",
-  "license": "CC BY-SA 3.0 IGO",
-  "page": "https://commons.wikimedia.org/wiki/File:Palestinians_carry_out_a_search_and_rescue_operation_around_the_rubble_of_destroyed_building_after_an_Israeli_airstrike_in_Deir_el-Balah,_Gaza_Strip.jpg"
- },
- "new-istanbul": {
-  "file": "File:Istanbul skyline 01.jpg",
-  "artist": "SegLig",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Istanbul_skyline_01.jpg"
- },
- "new-tunis": {
-  "file": "File:Street in the medina of Tunis 01.jpg",
-  "artist": "Kritzolina",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Street_in_the_medina_of_Tunis_01.jpg"
- },
- "new-beqaa": {
-  "file": "File:Zahle,Lebanon.JPG",
-  "artist": "Nassif.seif",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Zahle,Lebanon.JPG"
- },
- "new-rabat": {
-  "file": "File:Honor guard at Mausoleum of Mohammed V, Rabat, Morocco.jpg",
-  "artist": "Petar Milošević",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Honor_guard_at_Mausoleum_of_Mohammed_V,_Rabat,_Morocco.jpg"
- },
- "new-malabo": {
-  "file": "File:Malabo a 13-oct-01.jpg",
-  "artist": "Ipisking",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Malabo_a_13-oct-01.jpg"
- },
- "brandenburg": {
-  "file": "File:Brandenburger Tor morgens.jpg",
-  "artist": "Thomas Wolf, www.foto-tw.de",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg"
- },
- "basra-terminal": {
-  "file": "File:Al Basrah Oil Terminal (ABOT).jpg",
-  "artist": "USACE Photo by Lisa Coghlan, upload by user:wikifreund, germany",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Al_Basrah_Oil_Terminal_(ABOT).jpg"
- },
- "golan": {
-  "file": "File:The view of the Galilee Panhandle from Naftali Mountains to the Hula Valley, the Golan Heights and the Hermon Range.jpg",
-  "artist": "בר",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:The_view_of_the_Galilee_Panhandle_from_Naftali_Mountains_to_the_Hula_Valley,_the_Golan_Heights_and_the_Hermon_Range.jpg"
- },
- "classroom": {
-  "file": "File:Primary School Classroom-Egypt-2021.jpg",
-  "artist": "Tarek Shawki Facebook Page",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Primary_School_Classroom-Egypt-2021.jpg"
- },
- "yamal": {
-  "file": "File:Lamine Yamal in 2025.jpg",
-  "artist": "Biso",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg"
- },
- "hippo": {
-  "file": "File:Hipopótamo (Hippopotamus amphibius), reserva natural Masái Mara, Kenia, 2024-05-20, DD 73.jpg",
-  "artist": "Diego Delso",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Hipopótamo_(Hippopotamus_amphibius),_reserva_natural_Masái_Mara,_Kenia,_2024-05-20,_DD_73.jpg"
- },
- "settlement": {
-  "file": "File:Maale Adumim 02 04-05-17 14-01.jpg",
-  "artist": "B1408",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Maale_Adumim_02_04-05-17_14-01.jpg"
- },
- "undof": {
-  "file": "File:UNDOF - camp Ziouani.jpg",
-  "artist": "Hardscarf",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:UNDOF_-_camp_Ziouani.jpg"
- },
- "ronaldo": {
-  "file": "File:Cristiano Ronaldo Al-Nassr 2023.jpg",
-  "artist": "Mohammad Hossein Movahedi Nejad",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Al-Nassr_2023.jpg"
- },
- "ebola": {
-  "file": "File:Ebola Treatment Unit.jpg",
-  "artist": "CDC Global",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ebola_Treatment_Unit.jpg"
- },
- "hira-cave": {
-  "file": "File:Jabal al-Nour And cave Hira.jpg",
-  "artist": "Sadath i",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Jabal_al-Nour_And_cave_Hira.jpg"
- },
- "zelensky": {
-  "file": "File:Volodymyr Zelensky Official portrait.jpg",
-  "artist": "http://www.president.gov.ua/",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_Official_portrait.jpg"
- },
- "poultry": {
-  "file": "File:Broiler Chickens 001.jpg",
-  "artist": "Icem4k",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Broiler_Chickens_001.jpg"
- },
- "bethlehem": {
-  "file": "File:The Christmas tree in Bethlehem.jpg",
-  "artist": "Nagham jamjoom",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Christmas_tree_in_Bethlehem.jpg"
- },
- "dollars": {
-  "file": "File:5 United States dollar banknotes (83434).jpg",
-  "artist": "Hamster28",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:5_United_States_dollar_banknotes_(83434).jpg"
- },
- "trading-room": {
-  "file": "File:Global Asset Trading Room.jpg",
-  "artist": "ManoBV16",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Global_Asset_Trading_Room.jpg"
- },
- "taiz": {
-  "file": "File:Taiz (15182373707).jpg",
-  "artist": "المصور أنس الحاج",
-  "license": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707).jpg"
- },
- "wheat": {
-  "file": "File:Wheat harvest in Egypt.jpg",
-  "artist": "Doaa Adel",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Wheat_harvest_in_Egypt.jpg"
- },
- "tiktok": {
-  "file": "File:TikTok app.jpg",
-  "artist": "Solen Feyissa",
-  "license": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg"
- },
- "dakhla": {
-  "file": "File:Dakhla Oasis view (May 2007).jpg",
-  "artist": "Vyacheslav Argenberg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Dakhla_Oasis_view_(May_2007).jpg"
- },
- "abu-dhabi": {
-  "file": "File:Abu Dhabi Skyline.jpg",
-  "artist": "comedian44",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline.jpg"
- },
- "cinema-archive": {
-  "file": "File:Empty Movie Theater Seats (54279616742).jpg",
-  "artist": "Eden, Janine and Jim from New York City",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Empty_Movie_Theater_Seats_(54279616742).jpg"
- },
- "egyptair-cargo": {
-  "file": "File:SU-GCF Airbus A330-243(P2F) Egyptair Cargo LHR 12.1.22.jpg",
-  "artist": "Colin Cooke Photo",
-  "license": "CC BY-SA 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:SU-GCF_Airbus_A330-243(P2F)_Egyptair_Cargo_LHR_12.1.22.jpg"
- },
- "pristina": {
-  "file": "File:City of Pristina,Kosovo in 2025.01.jpg",
-  "artist": "CAPTAIN RAJU",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:City_of_Pristina,Kosovo_in_2025.01.jpg"
- },
- "madrid-gran-via": {
-  "file": "File:Gran Via Madrid December 2023 03.jpg",
-  "artist": "Javier Perez Montes",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Gran_Via_Madrid_December_2023_03.jpg"
- },
- "bondi": {
-  "file": "File:Sydney (AU), Bondi Beach -- 2019 -- 2349.jpg",
-  "artist": "Dietmar Rabich",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Bondi_Beach_--_2019_--_2349.jpg"
- },
- "doha": {
-  "file": "File:Doha skyline in the morning (12544910974).jpg",
-  "artist": "Francisco Anzola",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Doha_skyline_in_the_morning_(12544910974).jpg"
- }
+  "cairo": {
+    "file": "File:View of Cairo from Azhar Park.jpg",
+    "artist": "Synaps commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Cairo_from_Azhar_Park.jpg",
+    "width": 3968,
+    "height": 2232
+  },
+  "metro": {
+    "file": "File:Cairo Metro Line 2 Maadi Jan-2006.jpg",
+    "artist": "Błażej Pindor",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cairo_Metro_Line_2_Maadi_Jan-2006.jpg"
+  },
+  "parliament": {
+    "file": "File:The Egyptian Parliament building.jpg",
+    "artist": "Abdelrhman 1990",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Egyptian_Parliament_building.jpg",
+    "width": 3189,
+    "height": 1793
+  },
+  "climate": {
+    "file": "File:President Biden speaks at the 2022 United Nations Climate Change Conference.jpg",
+    "artist": "White House",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Biden_speaks_at_the_2022_United_Nations_Climate_Change_Conference.jpg"
+  },
+  "stadium": {
+    "file": "File:Cairo stadium Egypt vs Senegal.jpg",
+    "artist": "Crosskimo",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cairo_stadium_Egypt_vs_Senegal.jpg",
+    "width": 3616,
+    "height": 1536
+  },
+  "stadium2": {
+    "file": "File:Cairo Stadium Afcon u23 2019.jpg",
+    "artist": "Crosskimo",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cairo_Stadium_Afcon_u23_2019.jpg",
+    "width": 4032,
+    "height": 3024
+  },
+  "gold": {
+    "file": "File:Gold bullion bars.jpg",
+    "artist": "Stevebidmead",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gold_bullion_bars.jpg",
+    "width": 5120,
+    "height": 3840
+  },
+  "bank": {
+    "file": "File:Main Bank of Egypt.jpg",
+    "artist": "Ahmed Yousry Mahfouz",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_Bank_of_Egypt.jpg",
+    "width": 7360,
+    "height": 4912
+  },
+  "nile": {
+    "file": "File:A boat on the river Nile in Cairo Egypt.jpg",
+    "artist": "Jim Joel",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_boat_on_the_river_Nile_in_Cairo_Egypt.jpg",
+    "width": 4032,
+    "height": 3024
+  },
+  "phone": {
+    "file": "File:Smartphone in Hand (Unsplash).jpg",
+    "artist": "NeONBRAND neonbrand",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
+    "width": 2462,
+    "height": 1641
+  },
+  "cat": {
+    "file": "File:Cat on a wall in Ghana.jpg",
+    "artist": "Fquasie",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cat_on_a_wall_in_Ghana.jpg",
+    "width": 5184,
+    "height": 3456
+  },
+  "office": {
+    "file": "File:LA2 Facit chair drawer.jpg",
+    "artist": "LA2",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LA2_Facit_chair_drawer.jpg",
+    "width": 2620,
+    "height": 2052
+  },
+  "ducks": {
+    "file": "File:Street ducks.jpg",
+    "artist": "Muzammil",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_ducks.jpg",
+    "width": 2226,
+    "height": 2226
+  },
+  "pyramids": {
+    "file": "File:Pyramids panorama at night - panoramio (1).jpg",
+    "artist": "David Broad",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramids_panorama_at_night_-_panoramio_(1).jpg",
+    "width": 3654,
+    "height": 1212
+  },
+  "koshary": {
+    "file": "File:Egyptian food Koshary.jpg",
+    "artist": "Dina Said",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg",
+    "width": 3031,
+    "height": 2101
+  },
+  "rain": {
+    "file": "Pexels #7637632",
+    "artist": "Pexels contributor",
+    "license": "Pexels License",
+    "page": "https://www.pexels.com/photo/person-with-umbrella-walking-on-street-near-road-in-rainy-day-7637632/"
+  },
+  "stock": {
+    "file": "File:Market centre in Tokyo stock exchange.jpg",
+    "artist": "ehnmark",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg",
+    "width": 1000,
+    "height": 750
+  },
+  "football": {
+    "file": "File:221000 - Football David Barber action - 3b - Sydney 2000 match photo.jpg",
+    "artist": "Sport the library",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:221000_-_Football_David_Barber_action_-_3b_-_Sydney_2000_match_photo.jpg",
+    "width": 2362,
+    "height": 1566
+  },
+  "nile-corniche": {
+    "file": "File:Cairo street scenes, Dec 2008.jpg",
+    "artist": "Ed Yourdon",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cairo_street_scenes,_Dec_2008.jpg",
+    "width": 3763,
+    "height": 2497
+  },
+  "cbe": {
+    "file": "File:Main Bank of Egypt.jpg",
+    "artist": "Ahmed Yousry Mahfouz",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_Bank_of_Egypt.jpg"
+  },
+  "hegseth": {
+    "file": "File:Pete Hegseth 2025 (cropped).jpg",
+    "artist": "U.S. Secretary of Defense",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_2025_(cropped).jpg"
+  },
+  "riyadh-skyline": {
+    "file": "File:Riyadh North Skyline .jpg",
+    "artist": "B.alotaby",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riyadh_North_Skyline_.jpg"
+  },
+  "sisi": {
+    "file": "File:Abdel Fattah el-Sisi September 2017.jpg",
+    "artist": "Official Internet Resources of the President of Russia (Cropped)",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abdel_Fattah_el-Sisi_September_2017.jpg"
+  },
+  "new-capital": {
+    "file": "File:Central business district, New Administrative Capital.jpg",
+    "artist": "Abdelrhman 1990",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_business_district,_New_Administrative_Capital.jpg"
+  },
+  "madbouly": {
+    "file": "File:Mostafa Madbouly (cropped).jpg",
+    "artist": "Office of the Prime Minister of Egypt",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mostafa_Madbouly_(cropped).jpg"
+  },
+  "hormuz": {
+    "file": "File:STS004-37-716 - Strait of Hormuz.jpg",
+    "artist": "NASA",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:STS004-37-716_-_Strait_of_Hormuz.jpg"
+  },
+  "eisenkot": {
+    "file": "File:Gadi Eisenkot (R H 3639).jpg",
+    "artist": "Ronen Horesh",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg"
+  },
+  "woolworths": {
+    "file": "File:Entrance to the Woolworths supermarket at Erindale August 2025.jpg",
+    "artist": "Nick-D",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Woolworths_supermarket_at_Erindale_August_2025.jpg"
+  },
+  "imf": {
+    "file": "File:11 International Monetary Fund IMF in Washington DC USA - Creative Commons CC-BY.jpg",
+    "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:11_International_Monetary_Fund_IMF_in_Washington_DC_USA_-_Creative_Commons_CC-BY.jpg"
+  },
+  "borg-el-arab": {
+    "file": "File:Borg El Arab Stadium, 2017.jpg",
+    "artist": "Ben5218",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borg_El_Arab_Stadium,_2017.jpg"
+  },
+  "jordan": {
+    "file": "File:Michael Jordan.jpg",
+    "artist": "Joshua Massel. Cropped by en:User:Quadzilla99",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Michael_Jordan.jpg"
+  },
+  "golden-globe": {
+    "file": "File:Golden Globe.jpg",
+    "artist": "Mavelus",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Globe.jpg"
+  },
+  "lab-mouse": {
+    "file": "File:Lab mouse mg 3244.jpg",
+    "artist": "Rama",
+    "license": "CC BY-SA 2.0 fr",
+    "page": "https://commons.wikimedia.org/wiki/File:Lab_mouse_mg_3244.jpg"
+  },
+  "mj": {
+    "file": "File:Michael Jackson, 1988 (3662754878).jpg",
+    "artist": "Alan Light",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Michael_Jackson,_1988_(3662754878).jpg"
+  },
+  "delivery-courier": {
+    "file": "File:Bolt Food courier with delivery bag.jpg",
+    "artist": "Alexander Corkhill",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bolt_Food_courier_with_delivery_bag.jpg"
+  },
+  "siegmund": {
+    "file": "File:(2026) AfD Ulrich Siegmund 160024148.jpg",
+    "artist": "Roy Zuo",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(2026)_AfD_Ulrich_Siegmund_160024148.jpg"
+  },
+  "state-dept": {
+    "file": "File:Exterior of the United States Department of State Harry S. Truman Building, Washington, D.C., spring 2024 - 12.jpg",
+    "artist": "U.S. Department of State",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_12.jpg"
+  },
+  "fuel-pump": {
+    "file": "File:Yellow Gas Pump - E86 and 86 Eco Unleaded (54558253711).jpg",
+    "artist": "Tony Webster",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yellow_Gas_Pump_-_E86_and_86_Eco_Unleaded_(54558253711).jpg"
+  },
+  "chiwan-port": {
+    "file": "File:Chiwan Container Terminal 2006.jpg",
+    "artist": "Niels Johannes",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiwan_Container_Terminal_2006.jpg"
+  },
+  "roman-carina": {
+    "file": "NASA — Carina Nebula Complex (Roman first images)",
+    "artist": "NASA, STScI, Caltech/IPAC",
+    "license": "Public domain",
+    "page": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+  },
+  "landtag": {
+    "file": "File:Magdeburg, Landtag von Sachsen-Anhalt,Magdeburg, Domplatz.jpg",
+    "artist": "Peter H. Feist",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magdeburg,_Landtag_von_Sachsen-Anhalt,Magdeburg,_Domplatz.jpg"
+  },
+  "nato-rutte.jpg": "Wikimedia Commons — CC0 — Rijksoverheid.nl",
+  "gaza-tents.jpg": "Wikimedia Commons — CC BY 4.0 — Foreign, Commonwealth & Development Office",
+  "cairo-rain.jpg": "Wikimedia Commons — CC BY 2.0 — Andrew A. Shenouda",
+  "egp-pound.jpg": "Wikimedia Commons — Public domain — Egyptian Central Bank",
+  "egy-stadium.jpg": "Wikimedia Commons — Public domain — Crosskimo",
+  "karnak-temple.jpg": "Wikimedia Commons — CC BY 4.0 — Vyacheslav Argenberg",
+  "strait-hormuz.jpg": "Wikimedia Commons — Public domain — U.S. Air Force",
+  "beirut-protests": {
+    "file": "File:Grand serail solidere 4.jpg",
+    "artist": "Elie plus",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_serail_solidere_4.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "airport-board": {
+    "file": "File:Departure Board at Christchurch airport.jpg",
+    "artist": "Archives New Zealand",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Departure_Board_at_Christchurch_airport.jpg",
+    "width": 1024,
+    "height": 768
+  },
+  "tehran-skyline": {
+    "file": "File:North of Tehran Skyline view.jpg",
+    "artist": "Ninara",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "saqqara-djoser": {
+    "file": "File:Pyramid of Djoser 2010.jpg",
+    "artist": "Wknight94",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_2010.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "taxi": {
+    "file": "File:Egyptian taxi (2700309831).jpg",
+    "artist": "Simona Scolari",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Egyptian_taxi_(2700309831).jpg",
+    "width": 2048,
+    "height": 1536
+  },
+  "refinery": {
+    "file": "File:Altona Oil Refinery Victoria.jpg",
+    "artist": "Sgroey",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altona_Oil_Refinery_Victoria.jpg",
+    "width": 2223,
+    "height": 951
+  },
+  "clinic": {
+    "file": "File:A One Medical clinic in Bethesda, Maryland 01.jpg",
+    "artist": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_One_Medical_clinic_in_Bethesda,_Maryland_01.jpg",
+    "width": 4032,
+    "height": 3024
+  },
+  "putin": {
+    "file": "File:Meeting of Vladimir Putin and Emomali Rahmon in Bishkek, November 2025 (A).jpg",
+    "artist": "Official website of the President of Russia",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meeting_of_Vladimir_Putin_and_Emomali_Rahmon_in_Bishkek,_November_2025_(A).jpg",
+    "width": 1880,
+    "height": 1160
+  },
+  "macron": {
+    "file": "File:Emmanuel Macron prononçant un discours à l'occasion des 10 ans des Jeunes avec Macron, au Cirque d'Hiver Bouglione à Paris.jpg",
+    "artist": "Page4Pol",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_pronon%C3%A7ant_un_discours_%C3%A0_l%27occasion_des_10_ans_des_Jeunes_avec_Macron,_au_Cirque_d%27Hiver_Bouglione_%C3%A0_Paris.jpg",
+    "width": 7008,
+    "height": 3947
+  },
+  "referee": {
+    "file": "File:20121209 PSG-Juvisy - assistant referee 03.jpg",
+    "artist": "Pierre-Yves Beaudouin",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20121209_PSG-Juvisy_-_assistant_referee_03.jpg",
+    "width": 4610,
+    "height": 2342
+  },
+  "damascus": {
+    "file": "File:Damascus, Syria, Panorama at sunset.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panorama_at_sunset.jpg",
+    "width": 4000,
+    "height": 2248
+  },
+  "eritrea": {
+    "file": "File:Asmara Montage.jpg",
+    "artist": "Jeff531",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Asmara_Montage.jpg",
+    "width": 1267,
+    "height": 2007
+  },
+  "campnou": {
+    "file": "File:2014. Camp Nou. Més que un club. Barcelona B40.jpg",
+    "artist": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg",
+    "width": 5240,
+    "height": 2732
+  },
+  "sudan": {
+    "file": "File:60th Road -Khartoum -Sudan-1.JPG",
+    "artist": "ASIM",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:60th_Road_-Khartoum_-Sudan-1.JPG",
+    "width": 3840,
+    "height": 2160
+  },
+  "syria-army": {
+    "file": "File:Damascus, Syria, Panorama at sunset.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panorama_at_sunset.jpg",
+    "width": 4000,
+    "height": 2248
+  },
+  "egypt-court": {
+    "file": "File:Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+    "artist": "Joe Gratz",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+    "width": 2160,
+    "height": 1440
+  },
+  "pentagon": {
+    "file": "File:AERIAL VIEW OF THE PENTAGON AND ONE OF ITS PARKING FIELDS - NARA - 547244.jpg",
+    "artist": "John Neubauer (NARA)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_THE_PENTAGON_AND_ONE_OF_ITS_PARKING_FIELDS_-_NARA_-_547244.jpg"
+  },
+  "prague": {
+    "file": "File:Panorama-prague-castle-2014.jpg",
+    "artist": "Jan Rybář/www.fotoguru.cz",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama-prague-castle-2014.jpg",
+    "width": 20633,
+    "height": 4997
+  },
+  "jgsdf-missile": {
+    "file": "File:13 12 032 R 自衛隊記念日 観閲式(Parade of Self-Defense Force) 76.jpg",
+    "artist": "Rikujojieitai Boueisho",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:13_12_032_R_%E8%87%AA%E8%A1%9B%E9%9A%8A%E8%A8%98%E5%BF%B5%E6%97%A5_%E8%A6%B3%E9%96%B2%E5%BC%8F(Parade_of_Self-Defense_Force)_76.jpg",
+    "width": 2048,
+    "height": 1360
+  },
+  "trump": {
+    "file": "File:2025 Official portraits Trump-Vance.png",
+    "artist": "U.S. Government",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_Official_portraits_Trump-Vance.png",
+    "width": 1883,
+    "height": 864
+  },
+  "train": {
+    "file": "File:Cairo Rail station outside view.JPG",
+    "artist": "Johnny 201",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cairo_Rail_station_outside_view.JPG",
+    "width": 4608,
+    "height": 3456
+  },
+  "sahure": {
+    "file": "File:Detail, Procession of deities at the mortuary temple of Pharaoh Sahure. From the Pyramid Complex of Sahure, Abusir. Neues Museum.jpg",
+    "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Detail,_Procession_of_deities_at_the_mortuary_temple_of_Pharaoh_Sahure._From_the_Pyramid_Complex_of_Sahure,_Abusir._Neues_Museum.jpg",
+    "width": 6016,
+    "height": 4016
+  },
+  "salah": {
+    "file": "File:FC Salzburg gegen Liverpool FC (UEFA Champions League 10.Dezember 2019) 08.jpg",
+    "artist": "",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Liverpool_FC_(UEFA_Champions_League_10.Dezember_2019)_08.jpg",
+    "width": 1115,
+    "height": 805
+  },
+  "milwaukee": {
+    "file": "File:2022 Wisconsin State Fair 21 (view of downtown Milwaukee from Wonderfair Wheel).jpg",
+    "artist": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2022_Wisconsin_State_Fair_21_(view_of_downtown_Milwaukee_from_Wonderfair_Wheel).jpg",
+    "width": 6000,
+    "height": 4000
+  },
+  "belgrade": {
+    "file": "File:Airport City, Belgrade 26.jpg",
+    "artist": "Lessormore",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Airport_City,_Belgrade_26.jpg",
+    "width": 3008,
+    "height": 5344
+  },
+  "azhar": {
+    "file": "File:Al-Azhar Mosque (Cairo).jpg",
+    "artist": "Виктор Пинчук",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Al-Azhar_Mosque_(Cairo).jpg",
+    "width": 982,
+    "height": 1308
+  },
+  "zaporizhzhia": {
+    "file": "File:Dnipro in Zaporizhzhia - 7777777kz.jpg",
+    "artist": "7777777kz",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dnipro_in_Zaporizhzhia_-_7777777kz.jpg",
+    "width": 2048,
+    "height": 1536
+  },
+  "kickboxing": {
+    "file": "File:MenFight.jpg",
+    "artist": "12019",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:MenFight.jpg",
+    "width": 2100,
+    "height": 1566
+  },
+  "luxor-hatshepsut": {
+    "file": "File:Temple of Hatshepsut, Luxor, Egypt.jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut,_Luxor,_Egypt.jpg"
+  },
+  "london-grocery": {
+    "file": "File:Supermarket pavement display Philip Lane Tottenham London England.jpg",
+    "artist": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket_pavement_display_Philip_Lane_Tottenham_London_England.jpg"
+  },
+  "lake-manly": {
+    "file": "File:Lake Manly from Badwater, Death Valley, Dec 2023 (1).jpg",
+    "artist": "Nomdeploom",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Manly_from_Badwater,_Death_Valley,_Dec_2023_(1).jpg"
+  },
+  "brussels": {
+    "file": "File:Grand-Place, Brussels - panorama, June 2018.jpg",
+    "artist": "Celuici",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand-Place,_Brussels_-_panorama,_June_2018.jpg"
+  },
+  "baghdad": {
+    "file": "File:A view of Baghdad from the Medical City building.jpg",
+    "artist": "Mohammed Qays",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Baghdad_from_the_Medical_City_building.jpg"
+  },
+  "new-cairo-univ": {
+    "file": "File:Cairo University after sunset.JPG",
+    "artist": "Faris knight",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cairo_University_after_sunset.JPG",
+    "width": 4247,
+    "height": 2371
+  },
+  "new-havana": {
+    "file": "File:1 Malecon Havana.jpg",
+    "artist": "PLBechly",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1_Malecon_Havana.jpg",
+    "width": 2533,
+    "height": 1893
+  },
+  "new-patriot": {
+    "file": "File:JASDF MIM-104 PAC-3 Launcher.JPG",
+    "artist": "Hunini",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:JASDF_MIM-104_PAC-3_Launcher.JPG",
+    "width": 4240,
+    "height": 2400
+  },
+  "new-nile": {
+    "file": "File:Nile Corniche.jpg",
+    "artist": "Phevos87",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nile_Corniche.jpg",
+    "width": 1024,
+    "height": 768
+  },
+  "new-taba": {
+    "file": "File:Taba border crossing - Egyptian side.jpg",
+    "artist": "smr shalaby",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Taba_border_crossing_-_Egyptian_side.jpg",
+    "width": 2592,
+    "height": 1944
+  },
+  "new-gamepad": {
+    "file": "File:Playstation DualSense Controller.png",
+    "artist": "Alex Cochrane",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png",
+    "width": 3120,
+    "height": 2760
+  },
+  "new-balloons": {
+    "file": "File:Illuminated hot air balloon.jpg",
+    "artist": "LeavXC",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Illuminated_hot_air_balloon.jpg",
+    "width": 2592,
+    "height": 3888
+  },
+  "new-power": {
+    "file": "File:Transmission Lines at Sunset.jpg",
+    "artist": "Kkiefuik\n\n This photo was taken with Canon EOS 90D",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Transmission_Lines_at_Sunset.jpg",
+    "width": 6960,
+    "height": 4640
+  },
+  "new-kaaba": {
+    "file": "File:Supplicating Pilgrim at Masjid Al Haram. Mecca, Saudi Arabia.jpg",
+    "artist": "Ali Mansuri",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Supplicating_Pilgrim_at_Masjid_Al_Haram._Mecca,_Saudi_Arabia.jpg",
+    "width": 1600,
+    "height": 1200
+  },
+  "new-zoo": {
+    "file": "File:Giza Zoo by Hatem Moushir 35.JPG",
+    "artist": "Hatem Moushir",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giza_Zoo_by_Hatem_Moushir_35.JPG",
+    "width": 4288,
+    "height": 3216
+  },
+  "new-heli": {
+    "file": "File:An Army CH-47 Chinook helicopter during a training exercise (210120-A-II094-096M).jpg",
+    "artist": "Elena Baladelli (according to Exif data)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:An_Army_CH-47_Chinook_helicopter_during_a_training_exercise_(210120-A-II094-096M).jpg",
+    "width": 4256,
+    "height": 2832
+  },
+  "new-market": {
+    "file": "File:Joachim Beuckelaer - The Four Elements- Earth - Google Art Project.jpg",
+    "artist": "Joachim Beuckelaer",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Joachim_Beuckelaer_-_The_Four_Elements-_Earth_-_Google_Art_Project.jpg",
+    "width": 3000,
+    "height": 2184
+  },
+  "new-palace": {
+    "file": "File:Buckingham Palace, West Facade - geograph.org.uk - 3271199.jpg",
+    "artist": "Richard Cooke",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_West_Facade_-_geograph.org.uk_-_3271199.jpg",
+    "width": 3968,
+    "height": 2232
+  },
+  "new-kuwait": {
+    "file": "File:Kuwait City Skyline at Night 3.jpg",
+    "artist": "Zairon",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_at_Night_3.jpg",
+    "width": 4334,
+    "height": 3121
+  },
+  "new-quake": {
+    "file": "File:2022 Luding earthquake rescue workers.jpg",
+    "artist": "中国新闻社 (China News Service)",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2022_Luding_earthquake_rescue_workers.jpg",
+    "width": 1920,
+    "height": 941
+  },
+  "new-kane": {
+    "file": "File:Harry Kane (24685589756) (cropped).jpg",
+    "artist": "enviro warrior from england",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harry_Kane_(24685589756)_(cropped).jpg",
+    "width": 1403,
+    "height": 1462
+  },
+  "new-qassam": {
+    "file": "File:Parade of Palestinian Mujahideen (01).jpg",
+    "artist": "Hadi Mohammad",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parade_of_Palestinian_Mujahideen_(01).jpg"
+  },
+  "gaza-deir": {
+    "file": "File:Palestinians carry out a search and rescue operation around the rubble of destroyed building after an Israeli airstrike in Deir el-Balah, Gaza Strip.jpg",
+    "artist": "Ashraf Amra",
+    "license": "CC BY-SA 3.0 IGO",
+    "page": "https://commons.wikimedia.org/wiki/File:Palestinians_carry_out_a_search_and_rescue_operation_around_the_rubble_of_destroyed_building_after_an_Israeli_airstrike_in_Deir_el-Balah,_Gaza_Strip.jpg"
+  },
+  "new-istanbul": {
+    "file": "File:Istanbul skyline 01.jpg",
+    "artist": "SegLig",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Istanbul_skyline_01.jpg"
+  },
+  "new-tunis": {
+    "file": "File:Street in the medina of Tunis 01.jpg",
+    "artist": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_in_the_medina_of_Tunis_01.jpg"
+  },
+  "new-beqaa": {
+    "file": "File:Zahle,Lebanon.JPG",
+    "artist": "Nassif.seif",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Zahle,Lebanon.JPG"
+  },
+  "new-rabat": {
+    "file": "File:Honor guard at Mausoleum of Mohammed V, Rabat, Morocco.jpg",
+    "artist": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Honor_guard_at_Mausoleum_of_Mohammed_V,_Rabat,_Morocco.jpg"
+  },
+  "new-malabo": {
+    "file": "File:Malabo a 13-oct-01.jpg",
+    "artist": "Ipisking",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Malabo_a_13-oct-01.jpg"
+  },
+  "brandenburg": {
+    "file": "File:Brandenburger Tor morgens.jpg",
+    "artist": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg"
+  },
+  "basra-terminal": {
+    "file": "File:Al Basrah Oil Terminal (ABOT).jpg",
+    "artist": "USACE Photo by Lisa Coghlan, upload by user:wikifreund, germany",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Al_Basrah_Oil_Terminal_(ABOT).jpg"
+  },
+  "golan": {
+    "file": "File:The view of the Galilee Panhandle from Naftali Mountains to the Hula Valley, the Golan Heights and the Hermon Range.jpg",
+    "artist": "בר",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_view_of_the_Galilee_Panhandle_from_Naftali_Mountains_to_the_Hula_Valley,_the_Golan_Heights_and_the_Hermon_Range.jpg"
+  },
+  "classroom": {
+    "file": "File:Primary School Classroom-Egypt-2021.jpg",
+    "artist": "Tarek Shawki Facebook Page",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Primary_School_Classroom-Egypt-2021.jpg"
+  },
+  "yamal": {
+    "file": "File:Lamine Yamal in 2025.jpg",
+    "artist": "Biso",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg"
+  },
+  "hippo": {
+    "file": "File:Hipopótamo (Hippopotamus amphibius), reserva natural Masái Mara, Kenia, 2024-05-20, DD 73.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hipopótamo_(Hippopotamus_amphibius),_reserva_natural_Masái_Mara,_Kenia,_2024-05-20,_DD_73.jpg"
+  },
+  "settlement": {
+    "file": "File:Maale Adumim 02 04-05-17 14-01.jpg",
+    "artist": "B1408",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maale_Adumim_02_04-05-17_14-01.jpg"
+  },
+  "undof": {
+    "file": "File:UNDOF - camp Ziouani.jpg",
+    "artist": "Hardscarf",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:UNDOF_-_camp_Ziouani.jpg"
+  },
+  "ronaldo": {
+    "file": "File:Cristiano Ronaldo Al-Nassr 2023.jpg",
+    "artist": "Mohammad Hossein Movahedi Nejad",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Al-Nassr_2023.jpg"
+  },
+  "ebola": {
+    "file": "File:Ebola Treatment Unit.jpg",
+    "artist": "CDC Global",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ebola_Treatment_Unit.jpg"
+  },
+  "hira-cave": {
+    "file": "File:Jabal al-Nour And cave Hira.jpg",
+    "artist": "Sadath i",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jabal_al-Nour_And_cave_Hira.jpg"
+  },
+  "zelensky": {
+    "file": "File:Volodymyr Zelensky Official portrait.jpg",
+    "artist": "http://www.president.gov.ua/",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_Official_portrait.jpg"
+  },
+  "poultry": {
+    "file": "File:Broiler Chickens 001.jpg",
+    "artist": "Icem4k",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Broiler_Chickens_001.jpg"
+  },
+  "bethlehem": {
+    "file": "File:The Christmas tree in Bethlehem.jpg",
+    "artist": "Nagham jamjoom",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Christmas_tree_in_Bethlehem.jpg"
+  },
+  "dollars": {
+    "file": "File:5 United States dollar banknotes (83434).jpg",
+    "artist": "Hamster28",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:5_United_States_dollar_banknotes_(83434).jpg"
+  },
+  "trading-room": {
+    "file": "File:Global Asset Trading Room.jpg",
+    "artist": "ManoBV16",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Global_Asset_Trading_Room.jpg"
+  },
+  "taiz": {
+    "file": "File:Taiz (15182373707).jpg",
+    "artist": "المصور أنس الحاج",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707).jpg"
+  },
+  "wheat": {
+    "file": "File:Wheat harvest in Egypt.jpg",
+    "artist": "Doaa Adel",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wheat_harvest_in_Egypt.jpg"
+  },
+  "tiktok": {
+    "file": "File:TikTok app.jpg",
+    "artist": "Solen Feyissa",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg"
+  },
+  "dakhla": {
+    "file": "File:Dakhla Oasis view (May 2007).jpg",
+    "artist": "Vyacheslav Argenberg",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dakhla_Oasis_view_(May_2007).jpg"
+  },
+  "abu-dhabi": {
+    "file": "File:Abu Dhabi Skyline.jpg",
+    "artist": "comedian44",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline.jpg"
+  },
+  "cinema-archive": {
+    "file": "File:Empty Movie Theater Seats (54279616742).jpg",
+    "artist": "Eden, Janine and Jim from New York City",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Empty_Movie_Theater_Seats_(54279616742).jpg"
+  },
+  "egyptair-cargo": {
+    "file": "File:SU-GCF Airbus A330-243(P2F) Egyptair Cargo LHR 12.1.22.jpg",
+    "artist": "Colin Cooke Photo",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SU-GCF_Airbus_A330-243(P2F)_Egyptair_Cargo_LHR_12.1.22.jpg"
+  },
+  "pristina": {
+    "file": "File:City of Pristina,Kosovo in 2025.01.jpg",
+    "artist": "CAPTAIN RAJU",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:City_of_Pristina,Kosovo_in_2025.01.jpg"
+  },
+  "madrid-gran-via": {
+    "file": "File:Gran Via Madrid December 2023 03.jpg",
+    "artist": "Javier Perez Montes",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gran_Via_Madrid_December_2023_03.jpg"
+  },
+  "bondi": {
+    "file": "File:Sydney (AU), Bondi Beach -- 2019 -- 2349.jpg",
+    "artist": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Bondi_Beach_--_2019_--_2349.jpg"
+  },
+  "doha": {
+    "file": "File:Doha skyline in the morning (12544910974).jpg",
+    "artist": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Doha_skyline_in_the_morning_(12544910974).jpg"
+  },
+  "un-assembly.jpg": {
+    "file": "File:United Nations General Assembly 2024.jpg",
+    "artist": "Mojnsen",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_2024.jpg"
+  }
 }
