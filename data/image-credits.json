@@ -460,7 +460,7 @@
   },
   "salah": {
     "file": "File:FC Salzburg gegen Liverpool FC (UEFA Champions League 10.Dezember 2019) 08.jpg",
-    "artist": "",
+    "artist": "Werner100359",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Liverpool_FC_(UEFA_Champions_League_10.Dezember_2019)_08.jpg",
     "width": 1115,
@@ -883,5 +883,13 @@
     "file": "File:Tripoli Central Business District at night 20070225.jpg",
     "artist": "Tarek Siala",
     "license": "CC BY 2.0"
+  },
+  "bombeiros-sc": {
+    "file": "File:Corpo de Bombeiros Militar de Santa Catarina.jpg",
+    "artist": "Antônio Carlos Mafalda / SECOM",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corpo_de_Bombeiros_Militar_de_Santa_Catarina.jpg",
+    "width": 1920,
+    "height": 2081
   }
 }
